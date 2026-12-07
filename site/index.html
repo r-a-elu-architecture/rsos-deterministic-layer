@@ -1,0 +1,122 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>Deterministic layer for code questions</title><style>body{font:15px/1.5 system-ui;max-width:1100px;margin:auto;padding:1em}pre{white-space:pre-wrap;background:#f6f6f4;padding:1em;border-radius:6px;font-size:13px}</style></head><body><nav><a href='#readme'>Overview</a> · <a href='#results'>Results</a> · <a href='#seals'>Seals</a> · <a href='#sources'>Sources</a></nav><section id='readme'><pre># A deterministic layer for questions about code
+
+A small, model-free layer that answers questions about software repositories by reading git&#x27;s objects directly: a question goes in, an
+answer (or a located place in the code) comes out. The same input gives the same bytes on Linux, macOS and Windows. It never guesses: a
+question it has no program for gets no answer. No model is called; the cost per answer is CPU seconds.
+
+Every result here was **sealed before it ran** (code and data fingerprinted, the seal timestamped with OpenTimestamps), run once per
+machine, and reported as it came out, including the misses, the crashes and the corrections.
+
+## Results
+Blind, on all 300 SWE-bench Lite issues, from the issue text alone: the first file the layer names is one the fix changed for 42.3 %
+of issues (whole-file BM25: 31.7 %), and one is in its top 5 for 71.7 % (BM25: 60.7 %), with evidence 3,775x smaller than the
+repository and no model. Identical on Linux, macOS and Windows. Full results, including the tests where other methods were ahead, in
+RESULTS.md; seals (hash and timestamp) in SEALS.md.
+
+## Replay
+
+```
+python -m pip install pyarrow              # only for det5/det6
+bash replay/fetch.sh det5 /tmp/det5        # fetch the public inputs at the pinned commits
+python replay/replay.py det5 /tmp/det5/test.parquet /tmp/det5/repos
+```
+`replay.py` reruns the layer and compares every answer with the published record byte for byte (prints MATCH). The published runs also
+signed each record into an append-only log; that signing runs through a core not included here, so replay uses a stub (`replay/shim/`)
+and compares the answers, which do not depend on signing.
+
+## Layout
+`layer/` the programs (det1.py–det6.py) · `record/` inputs (questions, pins, fingerprints) and results per machine · `seals/` timestamp proofs · `RESULTS.md` · `SEALS.md` · `replay/` fetch and
+replay · `SOURCES.md` inputs, addresses, licences.
+
+Licence: Apache 2.0 (LICENSE).
+</pre></section><section id='results'><pre># Results
+
+Every test was sealed before it ran (SEALS.md), ran once per machine, and is reported as measured. Crashes before any result were
+re-run once and are noted. Per-machine data: `record/&lt;test&gt;/RESULT_&lt;machine&gt;.json`. Machines: this project&#x27;s workspace (Linux) and
+GitHub-hosted runners (ubuntu-latest, macos-latest, windows-latest). In every test below, every answer was byte-identical on every machine.
+
+## Locating the code a fix changed (SWE-bench Lite, issue text only, no model)
+| Test | Issues | Layer: first file correct | Layer: correct file in top 5 | Whole-file BM25: first / top 5 |
+|---|---|---|---|---|
+| DET5 (first 6 per repository, blind) | 66 | 37.9 % | 71.2 % | 31.8 % / 60.6 % |
+| DET6 (all, same frozen code) | 300 | **42.3 %** | **71.7 %** | 31.7 % / 60.7 % |
+| DET6, the 234 issues never run before | 234 | 43.6 % | 71.8 % | 31.6 % / 60.7 % |
+
+Paired over the 300 issues (exact two-sided sign test): first file, layer right and BM25 wrong 64, the reverse 32 (p = 0.0014); top 5,
+44 vs 11 (p = 8.7e-6). The evidence handed on (3 definitions of the first file) is a median 3,775x smaller than the repository&#x27;s Python
+code. Median CPU per issue on a hosted runner, including indexing the repository at that commit: ~2 s. Truth: the .py files the
+reference patch modifies. Not compared: model-based localisation (it needs model calls).
+
+How it works: four views of one repository, fused by integer reciprocal-rank fusion: whole-file BM25; the best-matching definition per
+file (BM25 over class and function segments); files of definitions the issue names that resolve to one place; files whose path or
+module the issue names. All arithmetic is integer, so ranks are identical on every machine.
+
+## Answering and locating questions about repositories
+| Test | Set | Result |
+|---|---|---|
+| DET1 | 6 question kinds x 26 repositories (counts, most-changed file, last commit, size, licence blob) | 156 / 156 correct (checked against git&#x27;s own commands); 0 answers to 312 questions of 12 kinds it has no program for |
+| DET2 | SWE-QA, 720 questions, exact-name lookup | answered 59 (8.2 %); 55 of them name a file the reference answer names |
+| DET3 | SWE-QA, locate for all 720 (questions seen before; development) | first file 54.8 %, top 5 72.6 %; whole-file BM25 47.4 % / 71.7 % |
+| DET4 | SWE-QA-Pro, 260 questions, 26 repositories (blind) | first file 48.8 %, top 5 74.8 %; **whole-file BM25 ahead: 52.8 % / 87.0 %**; a link-following step lowered the layer by 5.5 points |
+
+Correction (DET3): the sealed rule let the layer score by a definition name while BM25 could score only by file; the figures above score
+both by file. As sealed: 82.9 % vs 63.2 %.
+
+## Content distribution over git history (LAW1–LAW4)
+Measured on the 30 most-starred Python repositories at pinned commits; code depends on components not in this release (data only).
+- LAW1: a cost formula predicted the bytes of sending each needed object once against per-receiver packs within its band on 24 of 26
+  repositories; one signed log, identical on four machines and three operating systems.
+- LAW2: against multicast, equal bytes on the medium (1.017x); receivers keep 3.32x fewer bytes; 6.09x less on the last hop than a
+  shared cache. Correction: the arm labelled &quot;git packs&quot; did not model git&#x27;s hash check on receipt; real git, IPFS and NDN also refuse
+  the 780 corrupted objects. The 0-of-780 result holds only against plain multicast and plain caches.
+- LAW3: the receiver&#x27;s held version predicts a median 98.75 % of new bytes; sending each change once (the coded-caching bound) is
+  ahead of this design by 1.24x on the medium.
+- LAW4: files produced by generators carry a median 0 % of the unpredicted bytes (max 18.7 %).
+</pre></section><section id='seals'><pre># Seals
+
+Every test was sealed before it ran: its code and data were fingerprinted in a seal document, and the seal was timestamped
+with OpenTimestamps (Bitcoin-anchored) before any machine ran it. The documents are kept private; their SHA-256 hashes and timestamp
+proofs are published here, so anyone can check that a document existed at the time its proof says, and later compare it if it is
+released. Timestamp proofs: `seals/&lt;test&gt;/&lt;file&gt;.ots` (verify with the `ots` client: `ots verify -d &lt;hash&gt; &lt;file&gt;.ots`).
+
+| Test | Document | SHA-256 | Timestamp proof |
+|---|---|---|---|
+| det1 | QUESTIONS_DET1.md | `145efdfa85a89f76f04d82752dd8654c78f2a11a0c09c3c403122b401d174572` | seals/det1/QUESTIONS_DET1.md.ots |
+| det1 | RESULTS_DET1.md | `f024cd172a098435d10b50fc2d793c827f268d6906d0cfc9a2abcee867768c21` | — |
+| det1 | SEAL_DET1.md | `d3f5a613ff7ea5b080420c31d3a4b91d038306d33b2fb44db05b6cd1bb82f207` | seals/det1/SEAL_DET1.md.ots |
+| det2 | RESULTS_DET2.md | `aff9e908c6992723bc8e9194726165ba438dba8bc784cd329a67480f2b0e674e` | — |
+| det2 | SEAL_DET2.md | `4f42d56b8c8fc4d757ac5d8bcc8c3512dcb07d164ab4d7a3abde6b0ab1305503` | seals/det2/SEAL_DET2.md.ots |
+| det3 | RESULTS_DET3.md | `920080fca665a13df2579bb448e2d905e1074cd1a89985c293b91c21a6d1b7a1` | — |
+| det3 | SEAL_DET3.md | `e5c0cc7ec988f9c8cf0e1c0bb2f15d1e725fc3d1f68f75d7bfdd274690e1c6dc` | seals/det3/SEAL_DET3.md.ots |
+| det4 | RESULTS_DET4.md | `7e0e173563ed0a190c3759778d96c7b866f1645b54606511d8b1ed0793810fa5` | — |
+| det4 | SEAL_DET4.md | `6e6b21d79f39b22aefffa894b989e9bb4511de4667f92639fcd78d41956dad1c` | seals/det4/SEAL_DET4.md.ots |
+| det5 | ADDENDUM2_DET5_YAML.md | `87a39ea9ed8870b1966912ee9cd5cbde04879ed642e6ba19b25a261bc21cc4f3` | seals/det5/ADDENDUM2_DET5_YAML.md.ots |
+| det5 | ADDENDUM_DET5_FETCH.md | `f24db39efb6eb6045d885bf5c60e31c79ec4404d5803a91d9221462566ef1609` | seals/det5/ADDENDUM_DET5_FETCH.md.ots |
+| det5 | RESULTS_DET5.md | `f0e7e6674f8c6048b4930d7c127cb3bf0ee45c75c38dc797cf847e45e6825b7b` | — |
+| det5 | SEAL_DET5.md | `fa7e8300421e29c9c7d30f575e646812ac82166a3dd9c5657acd6aa3fe1a89cf` | seals/det5/SEAL_DET5.md.ots |
+| det6 | RESULTS_DET6.md | `a5466169d6e8b94b7c84ee6c7fc05f062b8dfc58c48326d064de8bcee7b21030` | — |
+| det6 | SEAL_DET6.md | `b54205ccb70a5cab37ef05e15826f5e6054fff663af01980bc7262c57307b1a0` | seals/det6/SEAL_DET6.md.ots |
+| law1 | RESULTS_LAW1.md | `4ac6c5d605514ad4c05e5fd8a0d5752d457ba4782243c7a8604c523f64eda61e` | — |
+| law1 | SEAL_LAW1.md | `d42c9bf92b86826f9995ecdcb0baf9a7737224a941231de882f3841251e88622` | seals/law1/SEAL_LAW1.md.ots |
+| law2 | CORRECTION_LAW2_GIT.md | `93ea2b40ac864d5903b0b47b7e94f0201b7c7e5de7f40f6a51836029c3504cb0` | — |
+| law2 | RESULTS_LAW2.md | `ca1310591e60d56ea0249235941032cd0e819584f202e4dd12b5a40488dda6c4` | — |
+| law2 | SEAL_LAW2.md | `aa4663ebe972c5f7de25156dac5f7a2571d4ea7f8b48515087b5f47cdca656a4` | seals/law2/SEAL_LAW2.md.ots |
+| law3 | ADDENDUM_LAW3_CRASH.md | `ee9b0566204f099bdd010a8b2a4a9fb515a85f3a5f4e40d96cf9695f071a9ef4` | seals/law3/ADDENDUM_LAW3_CRASH.md.ots |
+| law3 | RESULTS_LAW3.md | `ef7aa1fb90e77c4bff93948d24152934fabfc34cbde2519aa258669670863512` | — |
+| law3 | SEAL_LAW3.md | `24e38470cde58b3997b1114db25ab7b80931dae6954ed756c4181a3bc960316e` | seals/law3/SEAL_LAW3.md.ots |
+| law4 | RESULTS_LAW4.md | `c3aed7feccfb05a3c1957d0d54cc9d1eb4c8762b379c02da7ee04e1ae08e6c6e` | — |
+| law4 | SEAL_LAW4.md | `82cb6d4c7f31f56de2471fcd99a560ca2a7aa12ac98e1d18360b97e9dd5fd4ad` | seals/law4/SEAL_LAW4.md.ots |
+</pre></section><section id='sources'><pre># Sources
+
+Every external input is used by address: fetched from its holder, checked against the fingerprint in the record, never redistributed here.
+
+| Input | Holder / address | Licence | Fingerprint |
+|---|---|---|---|
+| SWE-QA questions (15 files) | https://huggingface.co/datasets/swe-qa/SWE-QA-Benchmark | Apache 2.0 | record/det2/SWEQA_SHA256SUMS |
+| SWE-QA repository pins | https://github.com/peng-weihan/SWE-QA-Bench (repo_commit.txt, at c13deac7a0d99b0ca2e593e004c4739475785b08) | Apache 2.0 | record/det2/PINS_DET2.txt |
+| SWE-QA-Pro questions | https://huggingface.co/datasets/TIGER-Lab/SWE-QA-Pro-Bench (data/test.jsonl) | Apache 2.0 | record/det4/SWEQAPRO_SHA256SUMS |
+| SWE-bench Lite test split | https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite | MIT (SWE-bench project, https://github.com/SWE-bench/SWE-bench); the dataset card declares no licence | record/det5/SWEBL_SHA256SUMS |
+| Source repositories | https://github.com/&lt;owner&gt;/&lt;repo&gt; at the commits in record/*/PINS_* | each under its own licence; read, not redistributed | commit ids in the pin files |
+
+Licence re-check required before any public release: SWE-bench Lite&#x27;s dataset card declares no licence (the SWE-bench project is MIT).
+</pre></section></body></html>

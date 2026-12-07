@@ -1,0 +1,2775 @@
+{
+ "head": "aa2c0d308df25c1aa867ee0114f3dac89b0afd7cea2b24d198a6f798ce9ce493",
+ "records": 67,
+ "rows": [
+  {
+   "instance": "astropy__astropy-12907",
+   "repo": "astropy/astropy",
+   "gold": [
+    "astropy/modeling/separable.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "astropy/modeling/separable.py",
+    "astropy/modeling/core.py",
+    "astropy/modeling/projections.py",
+    "astropy/modeling/functional_models.py",
+    "astropy/table/tests/test_table.py"
+   ],
+   "field": [
+    "astropy/modeling/separable.py",
+    "astropy/modeling/tests/test_separable.py",
+    "astropy/modeling/tests/test_models.py",
+    "astropy/modeling/core.py",
+    "astropy/modeling/tests/test_core.py"
+   ],
+   "det4_layer": [
+    "astropy/modeling/separable.py",
+    "astropy/modeling/separable.py",
+    "astropy/modeling/tests/test_separable.py",
+    "astropy/modeling/core.py",
+    "astropy/modeling/tests/test_core.py"
+   ],
+   "repo_py_bytes": 12523181,
+   "evidence_bytes": 3925,
+   "evidence": [
+    "astropy/modeling/separable.py:66:separability_matrix",
+    "astropy/modeling/separable.py:27:is_separable",
+    "astropy/modeling/separable.py:290:_separable"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "astropy__astropy-14182",
+   "repo": "astropy/astropy",
+   "gold": [
+    "astropy/io/ascii/rst.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "astropy/io/ascii/core.py",
+    "astropy/io/ascii/connect.py",
+    "astropy/table/table.py",
+    "astropy/tests/runner.py",
+    "astropy/io/fits/hdu/hdulist.py"
+   ],
+   "field": [
+    "astropy/io/ascii/ui.py",
+    "astropy/io/ascii/core.py",
+    "astropy/io/ascii/docs.py",
+    "astropy/io/ascii/tests/test_fixedwidth.py",
+    "astropy/io/registry/interface.py"
+   ],
+   "det4_layer": [
+    "astropy/io/ascii/ui.py",
+    "astropy/io/ascii/ui.py",
+    "astropy/io/ascii/fastbasic.py",
+    "astropy/io/ascii/core.py",
+    "astropy/io/ascii/tests/test_write.py"
+   ],
+   "repo_py_bytes": 12865201,
+   "evidence_bytes": 5727,
+   "evidence": [
+    "astropy/io/ascii/core.py:1793:_get_writer",
+    "astropy/io/ascii/core.py:1205:__init__",
+    "astropy/io/ascii/core.py:136:_writerow"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "astropy__astropy-14365",
+   "repo": "astropy/astropy",
+   "gold": [
+    "astropy/io/ascii/qdp.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "astropy/io/ascii/qdp.py",
+    "astropy/table/tests/test_table.py",
+    "astropy/io/fits/util.py",
+    "astropy/io/registry/interface.py",
+    "astropy/coordinates/sky_coordinate.py"
+   ],
+   "field": [
+    "astropy/io/ascii/qdp.py",
+    "astropy/io/ascii/tests/test_qdp.py",
+    "astropy/io/ascii/__init__.py",
+    "astropy/io/ascii/tests/test_write.py",
+    "astropy/io/ascii/cds.py"
+   ],
+   "det4_layer": [
+    "astropy/io/ascii/qdp.py",
+    "astropy/io/ascii/tests/test_qdp.py",
+    "astropy/io/ascii/tests/test_qdp.py",
+    "astropy/io/ascii/tests/test_qdp.py",
+    "astropy/io/ascii/qdp.py"
+   ],
+   "repo_py_bytes": 13030368,
+   "evidence_bytes": 7400,
+   "evidence": [
+    "astropy/io/ascii/qdp.py:523:QDP",
+    "astropy/io/ascii/qdp.py:425:_write_table_qdp",
+    "astropy/io/ascii/qdp.py:385:_read_table_qdp"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "astropy__astropy-14995",
+   "repo": "astropy/astropy",
+   "gold": [
+    "astropy/nddata/mixins/ndarithmetic.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "astropy/nddata/mixins/ndarithmetic.py",
+    "astropy/nddata/nddata_withmixins.py",
+    "astropy/cosmology/_io/mapping.py",
+    "astropy/nddata/mixins/tests/test_ndarithmetic.py",
+    "astropy/nddata/compat.py"
+   ],
+   "field": [
+    "astropy/nddata/mixins/ndarithmetic.py",
+    "astropy/nddata/ccddata.py",
+    "astropy/nddata/nduncertainty.py",
+    "astropy/nddata/mixins/tests/test_ndarithmetic.py",
+    "astropy/table/column.py"
+   ],
+   "det4_layer": [
+    "astropy/nddata/mixins/ndarithmetic.py",
+    "astropy/nddata/mixins/ndarithmetic.py",
+    "astropy/nddata/compat.py",
+    "astropy/nddata/mixins/tests/test_ndarithmetic.py",
+    "astropy/table/column.py"
+   ],
+   "repo_py_bytes": 12955944,
+   "evidence_bytes": 13155,
+   "evidence": [
+    "astropy/nddata/mixins/ndarithmetic.py:485:_arithmetic_mask",
+    "astropy/nddata/mixins/ndarithmetic.py:166:_arithmetic",
+    "astropy/nddata/mixins/ndarithmetic.py:654:_prepare_then_do_arithmetic"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "astropy__astropy-6938",
+   "repo": "astropy/astropy",
+   "gold": [
+    "astropy/io/fits/fitsrec.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "astropy/io/fits/util.py",
+    "astropy/utils/iers/iers.py",
+    "astropy/io/fits/file.py",
+    "astropy/coordinates/representation.py",
+    "astropy/io/fits/fitsrec.py"
+   ],
+   "field": [
+    "astropy/io/fits/fitsrec.py",
+    "astropy/io/fits/hdu/table.py",
+    "astropy/io/fits/card.py",
+    "astropy/io/fits/column.py",
+    "astropy/io/fits/util.py"
+   ],
+   "det4_layer": [
+    "astropy/io/fits/fitsrec.py",
+    "astropy/io/fits/fitsrec.py",
+    "astropy/io/fits/tests/test_header.py",
+    "astropy/io/fits/fitsrec.py",
+    "astropy/table/tests/test_table.py"
+   ],
+   "repo_py_bytes": 8532526,
+   "evidence_bytes": 2565,
+   "evidence": [
+    "astropy/io/fits/util.py:276:decode_ascii",
+    "astropy/io/fits/util.py:261:encode_ascii",
+    "astropy/io/fits/util.py:690:_write_string"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "astropy__astropy-7746",
+   "repo": "astropy/astropy",
+   "gold": [
+    "astropy/wcs/wcs.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "astropy/wcs/wcs.py",
+    "astropy/coordinates/sky_coordinate.py",
+    "astropy/tests/runner.py",
+    "astropy/wcs/tests/test_wcs.py",
+    "astropy/table/tests/test_table.py"
+   ],
+   "field": [
+    "astropy/wcs/wcs.py",
+    "astropy/wcs/tests/test_wcs.py",
+    "astropy/wcs/docstrings.py",
+    "astropy/wcs/utils.py",
+    "astropy/visualization/wcsaxes/core.py"
+   ],
+   "det4_layer": [
+    "astropy/wcs/wcs.py",
+    "astropy/wcs/wcs.py",
+    "astropy/wcs/wcs.py",
+    "astropy/wcs/wcs.py",
+    "astropy/wcs/wcs.py"
+   ],
+   "repo_py_bytes": 8949962,
+   "evidence_bytes": 4824,
+   "evidence": [
+    "astropy/wcs/wcs.py:1349:wcs_pix2world",
+    "astropy/wcs/wcs.py:1214:_return_list_of_arrays",
+    "astropy/wcs/wcs.py:1233:_return_single_array"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "django__django-10914",
+   "repo": "django/django",
+   "gold": [
+    "django/conf/global_settings.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "django/core/files/uploadedfile.py",
+    "django/core/files/storage.py",
+    "tests/file_storage/tests.py",
+    "tests/files/tests.py",
+    "django/core/files/uploadhandler.py"
+   ],
+   "field": [
+    "tests/files/tests.py",
+    "django/conf/global_settings.py",
+    "tests/file_storage/tests.py",
+    "django/core/files/storage.py",
+    "tests/file_uploads/tests.py"
+   ],
+   "det4_layer": [
+    "tests/file_storage/tests.py",
+    "tests/file_storage/tests.py",
+    "tests/file_storage/tests.py",
+    "tests/file_storage/tests.py",
+    "tests/test_utils/tests.py"
+   ],
+   "repo_py_bytes": 13141064,
+   "evidence_bytes": 750,
+   "evidence": [
+    "django/core/files/uploadedfile.py:16:UploadedFile",
+    "django/core/files/uploadedfile.py:55:TemporaryUploadedFile",
+    "django/core/files/uploadedfile.py:59:__init__"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "django__django-10924",
+   "repo": "django/django",
+   "gold": [
+    "django/db/models/fields/__init__.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "django/db/models/fields/__init__.py",
+    "django/db/models/base.py",
+    "tests/admin_scripts/tests.py",
+    "tests/migrations/test_commands.py",
+    "django/core/management/commands/makemessages.py"
+   ],
+   "field": [
+    "tests/migrations/test_commands.py",
+    "django/core/management/commands/makemessages.py",
+    "tests/admin_scripts/tests.py",
+    "tests/file_storage/tests.py",
+    "django/db/migrations/writer.py"
+   ],
+   "det4_layer": [
+    "tests/admin_scripts/tests.py",
+    "django/core/management/commands/makemessages.py",
+    "tests/admin_scripts/tests.py",
+    "tests/admin_scripts/tests.py",
+    "tests/admin_scripts/tests.py"
+   ],
+   "repo_py_bytes": 13270784,
+   "evidence_bytes": 1047,
+   "evidence": [
+    "django/db/models/fields/__init__.py:1661:FilePathField",
+    "django/db/models/fields/__init__.py:1688:deconstruct",
+    "django/db/models/fields/__init__.py:1710:formfield"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "django__django-11001",
+   "repo": "django/django",
+   "gold": [
+    "django/db/models/sql/compiler.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "django/db/models/sql/compiler.py",
+    "django/db/models/expressions.py",
+    "django/db/models/query.py",
+    "tests/postgres_tests/test_hstore.py",
+    "tests/ordering/tests.py"
+   ],
+   "field": [
+    "django/db/models/sql/compiler.py",
+    "django/db/models/expressions.py",
+    "django/db/backends/base/operations.py",
+    "django/db/models/sql/query.py",
+    "django/db/models/query.py"
+   ],
+   "det4_layer": [
+    "django/db/models/sql/compiler.py",
+    "django/db/models/sql/compiler.py",
+    "django/db/models/sql/compiler.py",
+    "django/db/models/sql/compiler.py",
+    "tests/queries/tests.py"
+   ],
+   "repo_py_bytes": 13271447,
+   "evidence_bytes": 8323,
+   "evidence": [
+    "django/db/models/sql/compiler.py:252:get_order_by",
+    "django/db/models/sql/compiler.py:401:get_combinator_sql",
+    "django/db/models/sql/compiler.py:364:get_extra_select"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "django__django-11019",
+   "repo": "django/django",
+   "gold": [
+    "django/forms/widgets.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "django/forms/widgets.py",
+    "django/forms/forms.py",
+    "django/forms/fields.py",
+    "tests/forms_tests/tests/test_media.py",
+    "django/contrib/admin/widgets.py"
+   ],
+   "field": [
+    "tests/forms_tests/tests/test_media.py",
+    "django/forms/widgets.py",
+    "django/contrib/admin/widgets.py",
+    "tests/admin_inlines/admin.py",
+    "django/contrib/admin/helpers.py"
+   ],
+   "det4_layer": [
+    "tests/forms_tests/tests/test_media.py",
+    "tests/forms_tests/tests/test_media.py",
+    "django/contrib/admin/widgets.py",
+    "django/contrib/admin/widgets.py",
+    "django/forms/widgets.py"
+   ],
+   "repo_py_bytes": 13157084,
+   "evidence_bytes": 662,
+   "evidence": [
+    "django/forms/widgets.py:42:__init__",
+    "django/forms/widgets.py:54:__repr__",
+    "django/forms/widgets.py:82:render_js"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "django__django-11039",
+   "repo": "django/django",
+   "gold": [
+    "django/core/management/commands/sqlmigrate.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "tests/migrations/test_commands.py",
+    "django/db/transaction.py",
+    "django/db/migrations/migration.py",
+    "django/core/management/commands/sqlmigrate.py",
+    "tests/migrations/test_executor.py"
+   ],
+   "field": [
+    "django/core/management/commands/sqlmigrate.py",
+    "django/db/migrations/migration.py",
+    "django/db/backends/base/base.py",
+    "tests/migrations/test_executor.py",
+    "tests/migrations/test_commands.py"
+   ],
+   "det4_layer": [
+    "tests/migrations/test_commands.py",
+    "tests/migrations/test_operations.py",
+    "django/db/backends/base/schema.py",
+    "tests/migrations/test_executor.py",
+    "django/db/migrations/migration.py"
+   ],
+   "repo_py_bytes": 13165604,
+   "evidence_bytes": 4707,
+   "evidence": [
+    "tests/migrations/test_commands.py:607:test_sqlmigrate_for_non_atomic_migration",
+    "tests/migrations/test_commands.py:562:test_sqlmigrate_backwards",
+    "tests/migrations/test_commands.py:524:test_sqlmigrate_forwards"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "django__django-11049",
+   "repo": "django/django",
+   "gold": [
+    "django/db/models/fields/__init__.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "tests/model_fields/test_durationfield.py",
+    "tests/validation/test_error_messages.py",
+    "django/db/models/fields/__init__.py",
+    "tests/utils_tests/test_dateparse.py",
+    "django/utils/duration.py"
+   ],
+   "field": [
+    "tests/model_fields/test_durationfield.py",
+    "tests/validation/test_error_messages.py",
+    "tests/forms_tests/field_tests/test_durationfield.py",
+    "tests/utils_tests/test_dateparse.py",
+    "django/db/models/fields/__init__.py"
+   ],
+   "det4_layer": [
+    "django/db/models/fields/__init__.py",
+    "django/db/models/fields/__init__.py",
+    "tests/validation/test_error_messages.py",
+    "tests/model_fields/test_durationfield.py",
+    "django/db/models/fields/__init__.py"
+   ],
+   "repo_py_bytes": 13163180,
+   "evidence_bytes": 1010,
+   "evidence": [
+    "tests/model_fields/test_durationfield.py:70:test_invalid_string",
+    "tests/model_fields/test_durationfield.py:14:test_simple_roundtrip",
+    "tests/model_fields/test_durationfield.py:35:setUpTestData"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "matplotlib__matplotlib-18869",
+   "repo": "matplotlib/matplotlib",
+   "gold": [
+    "lib/matplotlib/__init__.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "lib/matplotlib/__init__.py",
+    "lib/matplotlib/testing/decorators.py",
+    "setupext.py",
+    "lib/matplotlib/figure.py",
+    "doc/conf.py"
+   ],
+   "field": [
+    "tutorials/introductory/usage.py",
+    "lib/matplotlib/__init__.py",
+    "lib/matplotlib/testing/decorators.py",
+    "doc/conf.py",
+    "setupext.py"
+   ],
+   "det4_layer": [
+    "lib/matplotlib/__init__.py",
+    "lib/matplotlib/__init__.py",
+    "lib/matplotlib/__init__.py",
+    "lib/matplotlib/tests/test_backend_pgf.py",
+    "lib/matplotlib/figure.py"
+   ],
+   "repo_py_bytes": 7921630,
+   "evidence_bytes": 6352,
+   "evidence": [
+    "lib/matplotlib/__init__.py:288:impl",
+    "lib/matplotlib/__init__.py:258:_get_executable_info",
+    "lib/matplotlib/__init__.py:154:_check_versions"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "matplotlib__matplotlib-22711",
+   "repo": "matplotlib/matplotlib",
+   "gold": [
+    "lib/matplotlib/widgets.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "lib/matplotlib/widgets.py",
+    "lib/matplotlib/cbook/__init__.py",
+    "lib/matplotlib/figure.py",
+    "lib/matplotlib/transforms.py",
+    "lib/matplotlib/axes/_base.py"
+   ],
+   "field": [
+    "examples/widgets/range_slider.py",
+    "lib/matplotlib/widgets.py",
+    "lib/matplotlib/tests/test_widgets.py",
+    "examples/widgets/slider_demo.py",
+    "examples/widgets/slider_snap_demo.py"
+   ],
+   "det4_layer": [
+    "lib/matplotlib/widgets.py",
+    "examples/widgets/range_slider.py",
+    "lib/matplotlib/widgets.py",
+    "lib/matplotlib/tests/test_widgets.py",
+    "lib/matplotlib/tests/test_widgets.py"
+   ],
+   "repo_py_bytes": 8228883,
+   "evidence_bytes": 8095,
+   "evidence": [
+    "lib/matplotlib/widgets.py:888:set_val",
+    "lib/matplotlib/widgets.py:545:set_val",
+    "lib/matplotlib/widgets.py:331:__init__"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "matplotlib__matplotlib-22835",
+   "repo": "matplotlib/matplotlib",
+   "gold": [
+    "lib/matplotlib/artist.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "lib/matplotlib/colors.py",
+    "lib/matplotlib/artist.py",
+    "setupext.py",
+    "tutorials/intermediate/artists.py",
+    "lib/matplotlib/tests/test_widgets.py"
+   ],
+   "field": [
+    "lib/matplotlib/tests/test_image.py",
+    "tutorials/colors/colormapnorms.py",
+    "lib/matplotlib/tests/test_colorbar.py",
+    "lib/matplotlib/colors.py",
+    "lib/matplotlib/tests/test_colors.py"
+   ],
+   "det4_layer": [
+    "lib/matplotlib/colors.py",
+    "examples/images_contours_and_fields/colormap_normalizations.py",
+    "lib/matplotlib/artist.py",
+    "lib/matplotlib/tests/test_colorbar.py",
+    "lib/matplotlib/tests/test_colors.py"
+   ],
+   "repo_py_bytes": 8249947,
+   "evidence_bytes": 2606,
+   "evidence": [
+    "lib/matplotlib/colors.py:1904:inverse",
+    "lib/matplotlib/colors.py:1787:BoundaryNorm",
+    "lib/matplotlib/colors.py:2485:from_levels_and_colors"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "matplotlib__matplotlib-23299",
+   "repo": "matplotlib/matplotlib",
+   "gold": [
+    "lib/matplotlib/__init__.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "lib/matplotlib/pyplot.py",
+    "lib/matplotlib/_pylab_helpers.py",
+    "lib/matplotlib/backends/backend_qt.py",
+    "lib/matplotlib/__init__.py",
+    "tutorials/intermediate/artists.py"
+   ],
+   "field": [
+    "lib/matplotlib/pyplot.py",
+    "lib/matplotlib/backends/backend_nbagg.py",
+    "lib/matplotlib/tests/test_pickle.py",
+    "lib/matplotlib/tests/test_pyplot.py",
+    "lib/matplotlib/tests/test_backend_qt.py"
+   ],
+   "det4_layer": [
+    "lib/matplotlib/tests/test_pickle.py",
+    "lib/matplotlib/_pylab_helpers.py",
+    "lib/matplotlib/tests/test_backend_qt.py",
+    "lib/matplotlib/pyplot.py",
+    "lib/matplotlib/figure.py"
+   ],
+   "repo_py_bytes": 8306451,
+   "evidence_bytes": 1867,
+   "evidence": [
+    "lib/matplotlib/pyplot.py:918:close",
+    "lib/matplotlib/pyplot.py:879:get_fignums",
+    "lib/matplotlib/pyplot.py:858:gcf"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "matplotlib__matplotlib-23314",
+   "repo": "matplotlib/matplotlib",
+   "gold": [
+    "lib/mpl_toolkits/mplot3d/axes3d.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "lib/matplotlib/gridspec.py",
+    "lib/matplotlib/pyplot.py",
+    "lib/matplotlib/projections/geo.py",
+    "lib/matplotlib/tests/test_backend_svg.py",
+    "tutorials/intermediate/tight_layout_guide.py"
+   ],
+   "field": [
+    "lib/matplotlib/pyplot.py",
+    "lib/matplotlib/figure.py",
+    "lib/matplotlib/tests/test_tightlayout.py",
+    "lib/matplotlib/tests/test_axes.py",
+    "lib/matplotlib/tests/test_backend_svg.py"
+   ],
+   "det4_layer": [
+    "tutorials/intermediate/tight_layout_guide.py",
+    "lib/matplotlib/tests/test_backend_svg.py",
+    "lib/matplotlib/pyplot.py",
+    "lib/mpl_toolkits/tests/test_axisartist_floating_axes.py",
+    "lib/mpl_toolkits/tests/test_axisartist_floating_axes.py"
+   ],
+   "repo_py_bytes": 8288431,
+   "evidence_bytes": 4118,
+   "evidence": [
+    "lib/matplotlib/gridspec.py:707:subgridspec",
+    "lib/matplotlib/gridspec.py:264:subplots",
+    "lib/matplotlib/gridspec.py:441:locally_modified_subplot_params"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "matplotlib__matplotlib-23476",
+   "repo": "matplotlib/matplotlib",
+   "gold": [
+    "lib/matplotlib/figure.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "setupext.py",
+    "lib/matplotlib/__init__.py",
+    "lib/matplotlib/cbook/__init__.py",
+    "tutorials/intermediate/artists.py",
+    "lib/matplotlib/tests/test_backends_interactive.py"
+   ],
+   "field": [
+    "lib/matplotlib/tests/test_backends_interactive.py",
+    "setupext.py",
+    "lib/matplotlib/font_manager.py",
+    "setup.py",
+    "lib/matplotlib/__init__.py"
+   ],
+   "det4_layer": [
+    "lib/matplotlib/tests/test_backends_interactive.py",
+    "lib/matplotlib/tests/test_figure.py",
+    "lib/matplotlib/tests/test_figure.py",
+    "lib/matplotlib/tests/test_agg.py",
+    "setup.py"
+   ],
+   "repo_py_bytes": 8325201,
+   "evidence_bytes": 11324,
+   "evidence": [
+    "setupext.py:584:do_custom_build",
+    "setupext.py:104:get_and_extract_tarball",
+    "setupext.py:772:check"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "mwaskom__seaborn-2848",
+   "repo": "mwaskom/seaborn",
+   "gold": [
+    "seaborn/_oldcore.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "seaborn/axisgrid.py",
+    "seaborn/utils.py",
+    "seaborn/categorical.py",
+    "seaborn/_docstrings.py",
+    "seaborn/_oldcore.py"
+   ],
+   "field": [
+    "seaborn/_oldcore.py",
+    "seaborn/categorical.py",
+    "seaborn/distributions.py",
+    "seaborn/_docstrings.py",
+    "seaborn/relational.py"
+   ],
+   "det4_layer": [
+    "seaborn/categorical.py",
+    "seaborn/axisgrid.py",
+    "seaborn/categorical.py",
+    "seaborn/axisgrid.py",
+    "seaborn/matrix.py"
+   ],
+   "repo_py_bytes": 1774523,
+   "evidence_bytes": 17247,
+   "evidence": [
+    "seaborn/axisgrid.py:1976:pairplot",
+    "seaborn/axisgrid.py:631:map",
+    "seaborn/axisgrid.py:1138:__init__"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "mwaskom__seaborn-3010",
+   "repo": "mwaskom/seaborn",
+   "gold": [
+    "seaborn/_stats/regression.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "seaborn/_core/plot.py",
+    "seaborn/_stats/regression.py",
+    "seaborn/_core/groupby.py",
+    "tests/_core/test_groupby.py",
+    "seaborn/_core/scales.py"
+   ],
+   "field": [
+    "seaborn/_core/plot.py",
+    "seaborn/distributions.py",
+    "seaborn/_oldcore.py",
+    "seaborn/categorical.py",
+    "tests/_core/test_plot.py"
+   ],
+   "det4_layer": [
+    "seaborn/_core/plot.py",
+    "seaborn/_core/plot.py",
+    "seaborn/_stats/regression.py",
+    "seaborn/_core/groupby.py",
+    "seaborn/_stats/histogram.py"
+   ],
+   "repo_py_bytes": 1792884,
+   "evidence_bytes": 8941,
+   "evidence": [
+    "seaborn/_core/plot.py:1073:_compute_stats",
+    "seaborn/_core/plot.py:816:_plot",
+    "seaborn/_core/plot.py:1164:_setup_scales"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "mwaskom__seaborn-3190",
+   "repo": "mwaskom/seaborn",
+   "gold": [
+    "seaborn/_core/scales.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "seaborn/_core/plot.py",
+    "seaborn/_core/scales.py",
+    "seaborn/_stats/base.py",
+    "seaborn/_marks/bar.py",
+    "seaborn/palettes.py"
+   ],
+   "field": [
+    "seaborn/_core/plot.py",
+    "seaborn/_core/scales.py",
+    "seaborn/distributions.py",
+    "seaborn/_core/properties.py",
+    "seaborn/_oldcore.py"
+   ],
+   "det4_layer": [
+    "seaborn/_core/plot.py",
+    "seaborn/_core/plot.py",
+    "seaborn/_core/scales.py",
+    "seaborn/_core/scales.py",
+    "seaborn/_oldcore.py"
+   ],
+   "repo_py_bytes": 1833134,
+   "evidence_bytes": 8983,
+   "evidence": [
+    "seaborn/_core/plot.py:823:_plot",
+    "seaborn/_core/plot.py:1171:_setup_scales",
+    "seaborn/_core/plot.py:1080:_compute_stats"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "mwaskom__seaborn-3407",
+   "repo": "mwaskom/seaborn",
+   "gold": [
+    "seaborn/axisgrid.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "seaborn/axisgrid.py",
+    "seaborn/distributions.py",
+    "seaborn/regression.py",
+    "seaborn/categorical.py",
+    "seaborn/_core/data.py"
+   ],
+   "field": [
+    "seaborn/axisgrid.py",
+    "tests/test_axisgrid.py",
+    "seaborn/_oldcore.py",
+    "seaborn/distributions.py",
+    "seaborn/relational.py"
+   ],
+   "det4_layer": [
+    "seaborn/axisgrid.py",
+    "seaborn/_oldcore.py",
+    "seaborn/_oldcore.py",
+    "tests/_core/test_data.py",
+    "seaborn/_core/data.py"
+   ],
+   "repo_py_bytes": 1870633,
+   "evidence_bytes": 11297,
+   "evidence": [
+    "seaborn/axisgrid.py:2005:pairplot",
+    "seaborn/axisgrid.py:1513:_map_diag_iter_hue",
+    "seaborn/axisgrid.py:1431:map_diag"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "pallets__flask-4045",
+   "repo": "pallets/flask",
+   "gold": [
+    "src/flask/blueprints.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "src/flask/helpers.py",
+    "src/flask/scaffold.py",
+    "src/flask/blueprints.py",
+    "src/flask/app.py",
+    "src/flask/debughelpers.py"
+   ],
+   "field": [
+    "src/flask/helpers.py",
+    "src/flask/scaffold.py",
+    "src/flask/app.py",
+    "src/flask/blueprints.py",
+    "src/flask/wrappers.py"
+   ],
+   "det4_layer": [
+    "src/flask/helpers.py",
+    "src/flask/scaffold.py",
+    "src/flask/blueprints.py",
+    "src/flask/helpers.py",
+    "src/flask/blueprints.py"
+   ],
+   "repo_py_bytes": 528635,
+   "evidence_bytes": 8224,
+   "evidence": [
+    "src/flask/helpers.py:191:url_for",
+    "src/flask/helpers.py:219:external_url_handler",
+    "src/flask/helpers.py:702:get_root_path"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "pallets__flask-4992",
+   "repo": "pallets/flask",
+   "gold": [
+    "src/flask/config.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "src/flask/config.py",
+    "tests/test_blueprints.py",
+    "src/flask/testing.py",
+    "src/flask/scaffold.py",
+    "src/flask/app.py"
+   ],
+   "field": [
+    "src/flask/config.py",
+    "src/flask/helpers.py",
+    "src/flask/app.py",
+    "src/flask/scaffold.py",
+    "src/flask/cli.py"
+   ],
+   "det4_layer": [
+    "src/flask/config.py",
+    "src/flask/config.py",
+    "src/flask/scaffold.py",
+    "src/flask/config.py",
+    "tests/test_config.py"
+   ],
+   "repo_py_bytes": 555222,
+   "evidence_bytes": 4502,
+   "evidence": [
+    "src/flask/config.py:232:from_file",
+    "src/flask/config.py:165:from_pyfile",
+    "src/flask/config.py:29:Config"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "pallets__flask-5063",
+   "repo": "pallets/flask",
+   "gold": [
+    "src/flask/cli.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "src/flask/app.py",
+    "tests/test_blueprints.py",
+    "tests/test_basic.py",
+    "src/flask/scaffold.py",
+    "src/flask/blueprints.py"
+   ],
+   "field": [
+    "src/flask/app.py",
+    "tests/test_blueprints.py",
+    "src/flask/blueprints.py",
+    "tests/test_basic.py",
+    "src/flask/cli.py"
+   ],
+   "det4_layer": [
+    "tests/test_blueprints.py",
+    "src/flask/blueprints.py",
+    "tests/test_blueprints.py",
+    "tests/test_basic.py",
+    "src/flask/app.py"
+   ],
+   "repo_py_bytes": 551539,
+   "evidence_bytes": 13159,
+   "evidence": [
+    "src/flask/app.py:985:register_blueprint",
+    "src/flask/app.py:367:__init__",
+    "src/flask/app.py:1595:url_for"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "psf__requests-1963",
+   "repo": "psf/requests",
+   "gold": [
+    "requests/sessions.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "requests/sessions.py",
+    "requests/packages/urllib3/connectionpool.py",
+    "requests/packages/urllib3/poolmanager.py",
+    "requests/models.py",
+    "test_requests.py"
+   ],
+   "field": [
+    "requests/sessions.py",
+    "requests/packages/urllib3/connectionpool.py",
+    "requests/packages/urllib3/util.py",
+    "test_requests.py",
+    "requests/models.py"
+   ],
+   "det4_layer": [
+    "requests/sessions.py",
+    "requests/packages/urllib3/poolmanager.py",
+    "requests/packages/urllib3/connectionpool.py",
+    "requests/models.py",
+    "test_requests.py"
+   ],
+   "repo_py_bytes": 770820,
+   "evidence_bytes": 6687,
+   "evidence": [
+    "requests/sessions.py:84:resolve_redirects",
+    "requests/sessions.py:466:send",
+    "requests/sessions.py:427:post"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "psf__requests-2148",
+   "repo": "psf/requests",
+   "gold": [
+    "requests/models.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "requests/exceptions.py",
+    "requests/models.py",
+    "requests/packages/urllib3/response.py",
+    "requests/packages/urllib3/contrib/pyopenssl.py",
+    "requests/packages/urllib3/connectionpool.py"
+   ],
+   "field": [
+    "requests/models.py",
+    "requests/packages/urllib3/connectionpool.py",
+    "requests/utils.py",
+    "requests/packages/urllib3/response.py",
+    "requests/packages/urllib3/util/timeout.py"
+   ],
+   "det4_layer": [
+    "requests/models.py",
+    "requests/models.py",
+    "requests/packages/urllib3/response.py",
+    "requests/packages/urllib3/connectionpool.py",
+    "requests/packages/urllib3/response.py"
+   ],
+   "repo_py_bytes": 797819,
+   "evidence_bytes": 325,
+   "evidence": [
+    "requests/exceptions.py:70:ChunkedEncodingError",
+    "requests/exceptions.py:74:ContentDecodingError",
+    "requests/exceptions.py:62:InvalidSchema"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "psf__requests-2317",
+   "repo": "psf/requests",
+   "gold": [
+    "requests/sessions.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "requests/sessions.py",
+    "requests/packages/urllib3/packages/six.py",
+    "requests/utils.py",
+    "requests/models.py",
+    "test_requests.py"
+   ],
+   "field": [
+    "requests/packages/urllib3/contrib/pyopenssl.py",
+    "requests/packages/urllib3/packages/six.py",
+    "test_requests.py",
+    "requests/models.py",
+    "requests/utils.py"
+   ],
+   "det4_layer": [
+    "requests/packages/urllib3/packages/six.py",
+    "requests/packages/urllib3/request.py",
+    "requests/packages/urllib3/request.py",
+    "requests/utils.py",
+    "requests/packages/urllib3/request.py"
+   ],
+   "repo_py_bytes": 808171,
+   "evidence_bytes": 8437,
+   "evidence": [
+    "requests/sessions.py:378:request",
+    "requests/sessions.py:89:resolve_redirects",
+    "requests/sessions.py:222:rebuild_proxies"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "psf__requests-2674",
+   "repo": "psf/requests",
+   "gold": [
+    "requests/adapters.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "requests/packages/urllib3/exceptions.py",
+    "requests/exceptions.py",
+    "requests/packages/urllib3/connectionpool.py",
+    "requests/packages/urllib3/connection.py",
+    "requests/packages/urllib3/util/timeout.py"
+   ],
+   "field": [
+    "requests/packages/urllib3/connectionpool.py",
+    "requests/packages/urllib3/exceptions.py",
+    "requests/packages/urllib3/util/timeout.py",
+    "requests/packages/urllib3/connection.py",
+    "requests/packages/urllib3/response.py"
+   ],
+   "det4_layer": [
+    "requests/packages/urllib3/exceptions.py",
+    "requests/packages/urllib3/exceptions.py",
+    "requests/packages/urllib3/exceptions.py",
+    "requests/packages/urllib3/exceptions.py",
+    "requests/packages/urllib3/exceptions.py"
+   ],
+   "repo_py_bytes": 839046,
+   "evidence_bytes": 591,
+   "evidence": [
+    "requests/packages/urllib3/exceptions.py:95:TimeoutError",
+    "requests/packages/urllib3/exceptions.py:104:ReadTimeoutError",
+    "requests/packages/urllib3/exceptions.py:90:TimeoutStateError"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "psf__requests-3362",
+   "repo": "psf/requests",
+   "gold": [
+    "requests/utils.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "requests/models.py",
+    "requests/packages/urllib3/packages/six.py",
+    "tests/test_requests.py",
+    "requests/utils.py",
+    "requests/packages/urllib3/response.py"
+   ],
+   "field": [
+    "requests/models.py",
+    "tests/test_requests.py",
+    "requests/utils.py",
+    "tests/test_utils.py",
+    "requests/packages/urllib3/packages/six.py"
+   ],
+   "det4_layer": [
+    "tests/test_requests.py",
+    "requests/models.py",
+    "requests/models.py",
+    "requests/models.py",
+    "requests/models.py"
+   ],
+   "repo_py_bytes": 916761,
+   "evidence_bytes": 2936,
+   "evidence": [
+    "requests/models.py:653:iter_content",
+    "requests/models.py:702:iter_lines",
+    "requests/models.py:664:generate"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "psf__requests-863",
+   "repo": "psf/requests",
+   "gold": [
+    "requests/models.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "requests/models.py",
+    "requests/sessions.py",
+    "tests/test_requests.py",
+    "requests/auth.py",
+    "requests/hooks.py"
+   ],
+   "field": [
+    "requests/models.py",
+    "requests/sessions.py",
+    "requests/auth.py",
+    "tests/test_requests.py",
+    "requests/cookies.py"
+   ],
+   "det4_layer": [
+    "requests/sessions.py",
+    "tests/test_requests.py",
+    "requests/hooks.py",
+    "requests/models.py",
+    "requests/models.py"
+   ],
+   "repo_py_bytes": 1268516,
+   "evidence_bytes": 4393,
+   "evidence": [
+    "requests/models.py:48:__init__",
+    "requests/models.py:463:register_hook",
+    "requests/models.py:468:deregister_hook"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "pydata__xarray-3364",
+   "repo": "pydata/xarray",
+   "gold": [
+    "xarray/core/concat.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "xarray/core/combine.py",
+    "xarray/core/concat.py",
+    "xarray/core/variable.py",
+    "xarray/backends/api.py",
+    "xarray/core/computation.py"
+   ],
+   "field": [
+    "xarray/core/combine.py",
+    "xarray/core/variable.py",
+    "xarray/core/concat.py",
+    "xarray/backends/api.py",
+    "xarray/core/dataset.py"
+   ],
+   "det4_layer": [
+    "xarray/core/combine.py",
+    "xarray/core/concat.py",
+    "xarray/core/variable.py",
+    "xarray/core/variable.py",
+    "xarray/core/ops.py"
+   ],
+   "repo_py_bytes": 2669661,
+   "evidence_bytes": 21612,
+   "evidence": [
+    "xarray/core/combine.py:707:auto_combine",
+    "xarray/core/combine.py:472:combine_by_coords",
+    "xarray/core/combine.py:312:combine_nested"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "pydata__xarray-4094",
+   "repo": "pydata/xarray",
+   "gold": [
+    "xarray/core/dataarray.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "xarray/util/print_versions.py",
+    "xarray/core/dataarray.py",
+    "xarray/core/dataset.py",
+    "xarray/core/merge.py",
+    "xarray/backends/api.py"
+   ],
+   "field": [
+    "xarray/util/print_versions.py",
+    "xarray/backends/api.py",
+    "xarray/tests/test_backends.py",
+    "xarray/core/dataset.py",
+    "xarray/core/dataarray.py"
+   ],
+   "det4_layer": [
+    "xarray/util/print_versions.py",
+    "xarray/tests/__init__.py",
+    "xarray/core/dataset.py",
+    "xarray/core/dataarray.py",
+    "xarray/util/print_versions.py"
+   ],
+   "repo_py_bytes": 3108674,
+   "evidence_bytes": 4872,
+   "evidence": [
+    "xarray/util/print_versions.py:11:get_sys_info",
+    "xarray/util/print_versions.py:80:show_versions",
+    "xarray/util/print_versions.py:62:netcdf_and_hdf5_versions"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "pydata__xarray-4248",
+   "repo": "pydata/xarray",
+   "gold": [
+    "xarray/core/formatting.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "xarray/core/dataset.py",
+    "xarray/core/coordinates.py",
+    "xarray/core/dataarray.py",
+    "xarray/tests/test_dataset.py",
+    "xarray/tests/test_backends.py"
+   ],
+   "field": [
+    "xarray/core/dataarray.py",
+    "xarray/tests/test_backends.py",
+    "xarray/core/dataset.py",
+    "xarray/core/common.py",
+    "xarray/tests/test_conventions.py"
+   ],
+   "det4_layer": [
+    "xarray/tests/test_dataset.py",
+    "xarray/core/dataset.py",
+    "xarray/core/dataset.py",
+    "xarray/core/merge.py",
+    "xarray/core/dataarray.py"
+   ],
+   "repo_py_bytes": 3180618,
+   "evidence_bytes": 14517,
+   "evidence": [
+    "xarray/core/dataset.py:5606:filter_by_attrs",
+    "xarray/core/dataset.py:2338:reindex",
+    "xarray/core/dataset.py:5489:integrate"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "pydata__xarray-4493",
+   "repo": "pydata/xarray",
+   "gold": [
+    "xarray/core/variable.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "xarray/core/dataset.py",
+    "xarray/core/dataarray.py",
+    "xarray/util/print_versions.py",
+    "xarray/tests/test_dataset.py",
+    "xarray/tests/test_groupby.py"
+   ],
+   "field": [
+    "xarray/tests/test_backends.py",
+    "xarray/core/dataset.py",
+    "xarray/tests/test_dataset.py",
+    "xarray/util/print_versions.py",
+    "xarray/tests/test_dataarray.py"
+   ],
+   "det4_layer": [
+    "asv_bench/benchmarks/dataset_io.py",
+    "xarray/core/variable.py",
+    "xarray/backends/apiv2.py",
+    "asv_bench/benchmarks/dataset_io.py",
+    "xarray/backends/api.py"
+   ],
+   "repo_py_bytes": 3364798,
+   "evidence_bytes": 11421,
+   "evidence": [
+    "xarray/core/dataset.py:6221:map_blocks",
+    "xarray/core/dataset.py:1713:to_zarr",
+    "xarray/core/dataset.py:4733:map"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "pydata__xarray-5131",
+   "repo": "pydata/xarray",
+   "gold": [
+    "xarray/core/groupby.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "xarray/core/accessor_str.py",
+    "xarray/core/common.py",
+    "xarray/core/dataset.py",
+    "xarray/core/groupby.py",
+    "xarray/tests/test_extensions.py"
+   ],
+   "field": [
+    "xarray/core/accessor_str.py",
+    "xarray/core/dataset.py",
+    "xarray/tests/test_dataset.py",
+    "xarray/core/common.py",
+    "xarray/tests/test_backends.py"
+   ],
+   "det4_layer": [
+    "xarray/core/computation.py",
+    "xarray/tests/test_backends.py",
+    "xarray/tests/test_dataarray.py",
+    "xarray/tests/test_backends.py",
+    "xarray/tests/test_dataset.py"
+   ],
+   "repo_py_bytes": 3610672,
+   "evidence_bytes": 3323,
+   "evidence": [
+    "xarray/core/accessor_str.py:1930:_get_res",
+    "xarray/core/accessor_str.py:1295:rstrip",
+    "xarray/core/accessor_str.py:1228:strip"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "pylint-dev__pylint-5859",
+   "repo": "pylint-dev/pylint",
+   "gold": [
+    "pylint/checkers/misc.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "pylint/checkers/format.py",
+    "pylint/checkers/misc.py",
+    "tests/functional/f/fixme.py",
+    "pylint/lint/pylinter.py",
+    "tests/checkers/unittest_misc.py"
+   ],
+   "field": [
+    "pylint/checkers/misc.py",
+    "doc/conf.py",
+    "pylint/lint/pylinter.py",
+    "tests/functional/f/fixme.py",
+    "pylint/epylint.py"
+   ],
+   "det4_layer": [
+    "pylint/checkers/misc.py",
+    "pylint/checkers/misc.py",
+    "tests/functional/f/fixme.py",
+    "tests/checkers/unittest_misc.py",
+    "pylint/lint/pylinter.py"
+   ],
+   "repo_py_bytes": 2778220,
+   "evidence_bytes": 3538,
+   "evidence": [
+    "pylint/checkers/format.py:239:FormatChecker",
+    "pylint/checkers/format.py:695:remove_pylint_option_from_lines",
+    "pylint/checkers/format.py:815:register"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "pylint-dev__pylint-6506",
+   "repo": "pylint-dev/pylint",
+   "gold": [
+    "pylint/config/config_initialization.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "pylint/config/exceptions.py",
+    "pylint/config/config_initialization.py",
+    "pylint/epylint.py",
+    "pylint/__init__.py",
+    "pylint/checkers/format.py"
+   ],
+   "field": [
+    "pylint/config/config_initialization.py",
+    "tests/config/test_config.py",
+    "pylint/epylint.py",
+    "tests/config/test_argparse_config.py",
+    "pylint/config/arguments_manager.py"
+   ],
+   "det4_layer": [
+    "pylint/config/config_initialization.py",
+    "pylint/config/arguments_manager.py",
+    "pylint/config/exceptions.py",
+    "tests/config/test_config.py",
+    "pylint/lint/pylinter.py"
+   ],
+   "repo_py_bytes": 3002759,
+   "evidence_bytes": 435,
+   "evidence": [
+    "pylint/config/exceptions.py:14:_UnrecognizedOptionError",
+    "pylint/config/exceptions.py:8:UnrecognizedArgumentAction",
+    "pylint/config/exceptions.py:17:__init__"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "pylint-dev__pylint-7080",
+   "repo": "pylint-dev/pylint",
+   "gold": [
+    "pylint/lint/expand_modules.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "pylint/checkers/typecheck.py",
+    "pylint/checkers/format.py",
+    "tests/functional/a/attribute_defined_outside_init.py",
+    "doc/data/messages/a/attribute-defined-outside-init/bad.py",
+    "tests/functional/u/used/used_before_assignment_else_return.py"
+   ],
+   "field": [
+    "tests/functional/a/attribute_defined_outside_init.py",
+    "doc/data/messages/a/attribute-defined-outside-init/bad.py",
+    "tests/functional/m/mixin_class_rgx.py",
+    "doc/data/messages/a/attribute-defined-outside-init/good.py",
+    "tests/functional/a/access/access_member_before_definition.py"
+   ],
+   "det4_layer": [
+    "tests/functional/a/attribute_defined_outside_init.py",
+    "tests/functional/a/attribute_defined_outside_init.py",
+    "tests/functional/a/attribute_defined_outside_init.py",
+    "tests/functional/a/attribute_defined_outside_init.py",
+    "tests/functional/a/attribute_defined_outside_init.py"
+   ],
+   "repo_py_bytes": 3192856,
+   "evidence_bytes": 2868,
+   "evidence": [
+    "pylint/checkers/typecheck.py:562:_enum_has_attribute",
+    "pylint/checkers/typecheck.py:975:_compiled_generated_members",
+    "pylint/checkers/typecheck.py:2224:visit_setcomp"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "pylint-dev__pylint-7114",
+   "repo": "pylint-dev/pylint",
+   "gold": [
+    "pylint/lint/expand_modules.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "pylint/__init__.py",
+    "script/__init__.py",
+    "pylint/extensions/mccabe.py",
+    "tests/test_self.py",
+    "pylint/pyreverse/diagrams.py"
+   ],
+   "field": [
+    "tests/test_self.py",
+    "pylint/config/config_initialization.py",
+    "pylint/testutils/functional/__init__.py",
+    "tests/regrtest_data/import_package_subpackage_module.py",
+    "tests/testutils/test_functional_testutils.py"
+   ],
+   "det4_layer": [
+    "tests/test_self.py",
+    "pylint/utils/linterstats.py",
+    "pylint/utils/utils.py",
+    "tests/lint/unittest_lint.py",
+    "tests/test_self.py"
+   ],
+   "repo_py_bytes": 3218602,
+   "evidence_bytes": 1909,
+   "evidence": [
+    "pylint/__init__.py:80:modify_sys_path",
+    "pylint/__init__.py:27:run_pylint",
+    "pylint/__init__.py:40:_run_pylint_config"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "pylint-dev__pylint-7228",
+   "repo": "pylint-dev/pylint",
+   "gold": [
+    "pylint/config/argument.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "pylint/config/config_initialization.py",
+    "pylint/config/arguments_manager.py",
+    "pylint/testutils/functional/test_file.py",
+    "pylint/epylint.py",
+    "pylint/__init__.py"
+   ],
+   "field": [
+    "tests/regrtest_data/import_package_subpackage_module.py",
+    "pylint/testutils/lint_module_test.py",
+    "pylint/config/config_initialization.py",
+    "pylint/lint/base_options.py",
+    "pylint/config/config_file_parser.py"
+   ],
+   "det4_layer": [
+    "pylint/testutils/functional/test_file.py",
+    "pylint/testutils/lint_module_test.py",
+    "pylint/testutils/functional/test_file.py",
+    "pylint/config/arguments_manager.py",
+    "pylint/config/config_initialization.py"
+   ],
+   "repo_py_bytes": 3216188,
+   "evidence_bytes": 3824,
+   "evidence": [
+    "pylint/config/config_initialization.py:20:_config_initialization"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "pylint-dev__pylint-7993",
+   "repo": "pylint-dev/pylint",
+   "gold": [
+    "pylint/reporters/text.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "pylint/extensions/mccabe.py",
+    "pylint/reporters/text.py",
+    "doc/exts/pylint_messages.py",
+    "tests/reporters/unittest_reporting.py",
+    "pylint/testutils/_primer/primer_run_command.py"
+   ],
+   "field": [
+    "pylint/reporters/text.py",
+    "tests/reporters/unittest_reporting.py",
+    "doc/exts/pylint_messages.py",
+    "pylint/lint/base_options.py",
+    "pylint/testutils/_primer/primer_run_command.py"
+   ],
+   "det4_layer": [
+    "pylint/reporters/text.py",
+    "doc/exts/pylint_messages.py",
+    "pylint/testutils/_primer/primer_run_command.py",
+    "doc/exts/pylint_messages.py",
+    "tests/test_self.py"
+   ],
+   "repo_py_bytes": 3280642,
+   "evidence_bytes": 1094,
+   "evidence": [
+    "pylint/extensions/mccabe.py:60:default",
+    "pylint/extensions/mccabe.py:208:visit_module",
+    "pylint/extensions/mccabe.py:229:register"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "pytest-dev__pytest-11143",
+   "repo": "pytest-dev/pytest",
+   "gold": [
+    "src/_pytest/assertion/rewrite.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "src/_pytest/_py/path.py",
+    "src/_pytest/assertion/rewrite.py",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/pytester.py",
+    "src/_pytest/python.py"
+   ],
+   "field": [
+    "testing/acceptance_test.py",
+    "src/_pytest/assertion/rewrite.py",
+    "src/_pytest/config/__init__.py",
+    "testing/test_assertrewrite.py",
+    "src/_pytest/pytester.py"
+   ],
+   "det4_layer": [
+    "testing/acceptance_test.py",
+    "testing/test_conftest.py",
+    "testing/test_monkeypatch.py",
+    "testing/acceptance_test.py",
+    "src/_pytest/assertion/rewrite.py"
+   ],
+   "repo_py_bytes": 2844786,
+   "evidence_bytes": 4300,
+   "evidence": [
+    "src/_pytest/_py/path.py:1070:pyimport",
+    "src/_pytest/_py/path.py:543:_sortlist",
+    "src/_pytest/_py/path.py:268:LocalPath"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "pytest-dev__pytest-11148",
+   "repo": "pytest-dev/pytest",
+   "gold": [
+    "src/_pytest/pathlib.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "src/_pytest/logging.py",
+    "src/_pytest/debugging.py",
+    "src/_pytest/_py/path.py",
+    "src/_pytest/_code/code.py",
+    "src/_pytest/reports.py"
+   ],
+   "field": [
+    "src/_pytest/logging.py",
+    "doc/en/conf.py",
+    "src/_pytest/hookspec.py",
+    "src/_pytest/config/__init__.py",
+    "testing/logging/test_reporting.py"
+   ],
+   "det4_layer": [
+    "testing/logging/test_reporting.py",
+    "testing/logging/test_reporting.py",
+    "testing/logging/test_reporting.py",
+    "testing/test_capture.py",
+    "testing/logging/test_reporting.py"
+   ],
+   "repo_py_bytes": 2842137,
+   "evidence_bytes": 2828,
+   "evidence": [
+    "src/_pytest/logging.py:483:_force_enable_logging",
+    "src/_pytest/logging.py:615:LoggingPlugin",
+    "src/_pytest/logging.py:517:set_level"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "pytest-dev__pytest-5103",
+   "repo": "pytest-dev/pytest",
+   "gold": [
+    "src/_pytest/assertion/rewrite.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "src/_pytest/assertion/rewrite.py",
+    "src/_pytest/recwarn.py",
+    "src/_pytest/python.py",
+    "testing/python/raises.py",
+    "extra/get_issues.py"
+   ],
+   "field": [
+    "src/_pytest/python_api.py",
+    "src/_pytest/compat.py",
+    "src/_pytest/assertion/rewrite.py",
+    "src/_pytest/pathlib.py",
+    "testing/test_tmpdir.py"
+   ],
+   "det4_layer": [
+    "testing/python/metafunc.py",
+    "testing/test_tmpdir.py",
+    "testing/test_tmpdir.py",
+    "src/_pytest/skipping.py",
+    "src/_pytest/compat.py"
+   ],
+   "repo_py_bytes": 1950396,
+   "evidence_bytes": 7097,
+   "evidence": [
+    "src/_pytest/assertion/rewrite.py:343:_write_pyc",
+    "src/_pytest/assertion/rewrite.py:84:find_module",
+    "src/_pytest/assertion/rewrite.py:181:_early_rewrite_bailout"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "pytest-dev__pytest-5221",
+   "repo": "pytest-dev/pytest",
+   "gold": [
+    "src/_pytest/python.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "src/_pytest/fixtures.py",
+    "testing/python/fixtures.py",
+    "testing/test_doctest.py",
+    "testing/python/setup_only.py",
+    "src/_pytest/python.py"
+   ],
+   "field": [
+    "src/_pytest/fixtures.py",
+    "src/_pytest/python.py",
+    "testing/python/setup_only.py",
+    "testing/python/fixtures.py",
+    "src/_pytest/setuponly.py"
+   ],
+   "det4_layer": [
+    "testing/test_doctest.py",
+    "testing/test_doctest.py",
+    "testing/python/fixtures.py",
+    "testing/python/fixtures.py",
+    "src/_pytest/fixtures.py"
+   ],
+   "repo_py_bytes": 1939008,
+   "evidence_bytes": 4318,
+   "evidence": [
+    "src/_pytest/fixtures.py:596:_check_scope",
+    "src/_pytest/fixtures.py:1052:yield_fixture",
+    "src/_pytest/fixtures.py:516:_compute_fixture_value"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "pytest-dev__pytest-5227",
+   "repo": "pytest-dev/pytest",
+   "gold": [
+    "src/_pytest/logging.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "testing/python/fixtures.py",
+    "src/_pytest/python.py",
+    "testing/test_terminal.py",
+    "extra/get_issues.py",
+    "testing/test_junitxml.py"
+   ],
+   "field": [
+    "doc/en/conf.py",
+    "src/_pytest/junitxml.py",
+    "src/_pytest/assertion/rewrite.py",
+    "extra/get_issues.py",
+    "src/_pytest/reports.py"
+   ],
+   "det4_layer": [
+    "testing/test_junitxml.py",
+    "testing/test_junitxml.py",
+    "extra/get_issues.py",
+    "testing/test_pastebin.py",
+    "testing/python/fixtures.py"
+   ],
+   "repo_py_bytes": 1939446,
+   "evidence_bytes": 548,
+   "evidence": [
+    "testing/python/fixtures.py:1716:app",
+    "testing/python/fixtures.py:2824:test_app",
+    "testing/python/fixtures.py:1727:test_app"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "pytest-dev__pytest-5413",
+   "repo": "pytest-dev/pytest",
+   "gold": [
+    "src/_pytest/_code/code.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "src/_pytest/python_api.py",
+    "src/_pytest/pytester.py",
+    "src/_pytest/_code/code.py",
+    "src/_pytest/config/argparsing.py",
+    "src/_pytest/python.py"
+   ],
+   "field": [
+    "testing/code/test_excinfo.py",
+    "setup.py",
+    "src/_pytest/python_api.py",
+    "testing/test_doctest.py",
+    "src/_pytest/fixtures.py"
+   ],
+   "det4_layer": [
+    "testing/code/test_excinfo.py",
+    "testing/code/test_excinfo.py",
+    "testing/python/fixtures.py",
+    "src/_pytest/fixtures.py",
+    "testing/python/fixtures.py"
+   ],
+   "repo_py_bytes": 1913211,
+   "evidence_bytes": 15610,
+   "evidence": [
+    "src/_pytest/python_api.py:543:raises",
+    "src/_pytest/python_api.py:23:_cmp_raises_type_error",
+    "src/_pytest/python_api.py:337:approx"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "scikit-learn__scikit-learn-10297",
+   "repo": "scikit-learn/scikit-learn",
+   "gold": [
+    "sklearn/linear_model/ridge.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sklearn/linear_model/ridge.py",
+    "sklearn/linear_model/tests/test_ridge.py",
+    "sklearn/linear_model/coordinate_descent.py",
+    "sklearn/linear_model/least_angle.py",
+    "sklearn/model_selection/_search.py"
+   ],
+   "field": [
+    "sklearn/linear_model/ridge.py",
+    "sklearn/linear_model/tests/test_ridge.py",
+    "sklearn/model_selection/_search.py",
+    "sklearn/model_selection/tests/test_validation.py",
+    "sklearn/linear_model/coordinate_descent.py"
+   ],
+   "det4_layer": [
+    "sklearn/linear_model/ridge.py",
+    "sklearn/linear_model/tests/test_ridge.py",
+    "sklearn/linear_model/ridge.py",
+    "sklearn/linear_model/ridge.py",
+    "sklearn/linear_model/ridge.py"
+   ],
+   "repo_py_bytes": 7924998,
+   "evidence_bytes": 9735,
+   "evidence": [
+    "sklearn/linear_model/ridge.py:1147:RidgeCV",
+    "sklearn/linear_model/ridge.py:1247:RidgeClassifierCV",
+    "sklearn/linear_model/ridge.py:1100:fit"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "scikit-learn__scikit-learn-10508",
+   "repo": "scikit-learn/scikit-learn",
+   "gold": [
+    "sklearn/preprocessing/label.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sklearn/preprocessing/label.py",
+    "sklearn/externals/joblib/memory.py",
+    "sklearn/externals/funcsigs.py",
+    "sklearn/utils/tests/test_deprecation.py",
+    "sklearn/externals/joblib/numpy_pickle.py"
+   ],
+   "field": [
+    "sklearn/preprocessing/label.py",
+    "sklearn/utils/testing.py",
+    "sklearn/externals/joblib/numpy_pickle.py",
+    "sklearn/externals/joblib/memory.py",
+    "sklearn/preprocessing/data.py"
+   ],
+   "det4_layer": [
+    "sklearn/preprocessing/tests/test_label.py",
+    "sklearn/preprocessing/label.py",
+    "sklearn/preprocessing/tests/test_label.py",
+    "sklearn/preprocessing/tests/test_label.py",
+    "sklearn/utils/class_weight.py"
+   ],
+   "repo_py_bytes": 7802488,
+   "evidence_bytes": 9454,
+   "evidence": [
+    "sklearn/preprocessing/label.py:39:LabelEncoder",
+    "sklearn/preprocessing/label.py:159:LabelBinarizer",
+    "sklearn/preprocessing/label.py:392:label_binarize"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "scikit-learn__scikit-learn-10949",
+   "repo": "scikit-learn/scikit-learn",
+   "gold": [
+    "sklearn/utils/validation.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sklearn/utils/validation.py",
+    "sklearn/exceptions.py",
+    "examples/classification/plot_lda_qda.py",
+    "sklearn/utils/tests/test_validation.py",
+    "sklearn/decomposition/truncated_svd.py"
+   ],
+   "field": [
+    "sklearn/utils/tests/test_utils.py",
+    "sklearn/utils/tests/test_validation.py",
+    "sklearn/utils/__init__.py",
+    "sklearn/utils/validation.py",
+    "sklearn/preprocessing/tests/test_encoders.py"
+   ],
+   "det4_layer": [
+    "sklearn/utils/tests/test_validation.py",
+    "sklearn/utils/tests/test_validation.py",
+    "sklearn/utils/validation.py",
+    "sklearn/utils/estimator_checks.py",
+    "sklearn/preprocessing/tests/test_encoders.py"
+   ],
+   "repo_py_bytes": 7841238,
+   "evidence_bytes": 17708,
+   "evidence": [
+    "sklearn/utils/validation.py:354:check_array",
+    "sklearn/utils/validation.py:610:check_X_y",
+    "sklearn/utils/validation.py:818:check_symmetric"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "scikit-learn__scikit-learn-11040",
+   "repo": "scikit-learn/scikit-learn",
+   "gold": [
+    "sklearn/neighbors/base.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sklearn/neighbors/unsupervised.py",
+    "sklearn/datasets/samples_generator.py",
+    "sklearn/tests/test_pipeline.py",
+    "sklearn/externals/six.py",
+    "sklearn/manifold/locally_linear.py"
+   ],
+   "field": [
+    "sklearn/neighbors/lof.py",
+    "sklearn/neighbors/base.py",
+    "sklearn/neighbors/tests/test_neighbors.py",
+    "sklearn/neighbors/approximate.py",
+    "sklearn/manifold/locally_linear.py"
+   ],
+   "det4_layer": [
+    "sklearn/neighbors/unsupervised.py",
+    "sklearn/manifold/locally_linear.py",
+    "sklearn/neighbors/regression.py",
+    "sklearn/neighbors/tests/test_neighbors.py",
+    "sklearn/neighbors/classification.py"
+   ],
+   "repo_py_bytes": 8058696,
+   "evidence_bytes": 4465,
+   "evidence": [
+    "sklearn/neighbors/unsupervised.py:9:NearestNeighbors",
+    "sklearn/neighbors/unsupervised.py:115:__init__"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "scikit-learn__scikit-learn-11281",
+   "repo": "scikit-learn/scikit-learn",
+   "gold": [
+    "sklearn/mixture/base.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sklearn/utils/estimator_checks.py",
+    "sklearn/cluster/birch.py",
+    "sklearn/base.py",
+    "sklearn/mixture/gmm.py",
+    "sklearn/mixture/base.py"
+   ],
+   "field": [
+    "sklearn/utils/estimator_checks.py",
+    "examples/cluster/plot_kmeans_silhouette_analysis.py",
+    "sklearn/cluster/birch.py",
+    "sklearn/base.py",
+    "sklearn/pipeline.py"
+   ],
+   "det4_layer": [
+    "sklearn/utils/estimator_checks.py",
+    "sklearn/utils/estimator_checks.py",
+    "sklearn/cluster/birch.py",
+    "sklearn/utils/estimator_checks.py",
+    "sklearn/base.py"
+   ],
+   "repo_py_bytes": 8156256,
+   "evidence_bytes": 3466,
+   "evidence": [
+    "sklearn/utils/estimator_checks.py:1184:check_clustering",
+    "sklearn/utils/estimator_checks.py:1245:check_clusterer_compute_labels_predict",
+    "sklearn/utils/estimator_checks.py:215:_yield_clustering_checks"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "scikit-learn__scikit-learn-12471",
+   "repo": "scikit-learn/scikit-learn",
+   "gold": [
+    "sklearn/preprocessing/_encoders.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sklearn/preprocessing/_encoders.py",
+    "doc/tutorial/machine_learning_map/pyparsing.py",
+    "sklearn/decomposition/truncated_svd.py",
+    "sklearn/preprocessing/tests/test_encoders.py",
+    "examples/calibration/plot_calibration_multiclass.py"
+   ],
+   "field": [
+    "sklearn/preprocessing/tests/test_encoders.py",
+    "sklearn/preprocessing/_encoders.py",
+    "sklearn/preprocessing/label.py",
+    "sklearn/utils/testing.py",
+    "examples/compose/plot_column_transformer_mixed_types.py"
+   ],
+   "det4_layer": [
+    "sklearn/preprocessing/_encoders.py",
+    "sklearn/preprocessing/tests/test_encoders.py",
+    "sklearn/preprocessing/tests/test_encoders.py",
+    "sklearn/preprocessing/tests/test_encoders.py",
+    "sklearn/preprocessing/tests/test_encoders.py"
+   ],
+   "repo_py_bytes": 8535966,
+   "evidence_bytes": 9645,
+   "evidence": [
+    "sklearn/preprocessing/_encoders.py:121:OneHotEncoder",
+    "sklearn/preprocessing/_encoders.py:706:OrdinalEncoder",
+    "sklearn/preprocessing/_encoders.py:395:fit"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "sphinx-doc__sphinx-10325",
+   "repo": "sphinx-doc/sphinx",
+   "gold": [
+    "sphinx/ext/autodoc/__init__.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sphinx/ext/autodoc/__init__.py",
+    "tests/test_ext_autodoc_autoclass.py",
+    "sphinx/ext/autosummary/generate.py",
+    "tests/test_ext_autodoc_configs.py",
+    "sphinx/ext/inheritance_diagram.py"
+   ],
+   "field": [
+    "sphinx/ext/autodoc/__init__.py",
+    "tests/test_ext_autodoc_autoclass.py",
+    "tests/test_ext_autodoc_configs.py",
+    "sphinx/ext/autosummary/generate.py",
+    "doc/usage/extensions/example_numpy.py"
+   ],
+   "det4_layer": [
+    "sphinx/ext/autodoc/__init__.py",
+    "sphinx/ext/autodoc/__init__.py",
+    "tests/test_ext_autodoc_autoclass.py",
+    "sphinx/ext/inheritance_diagram.py",
+    "tests/test_ext_autodoc.py"
+   ],
+   "repo_py_bytes": 3786280,
+   "evidence_bytes": 3573,
+   "evidence": [
+    "sphinx/ext/autodoc/__init__.py:820:document_members",
+    "sphinx/ext/autodoc/__init__.py:1437:ClassDocumenter",
+    "sphinx/ext/autodoc/__init__.py:984:ModuleDocumenter"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": true,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "sphinx-doc__sphinx-10451",
+   "repo": "sphinx-doc/sphinx",
+   "gold": [
+    "sphinx/ext/autodoc/typehints.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sphinx/jinja2glue.py",
+    "tests/roots/test-ext-autodoc/target/typehints.py",
+    "tests/test_ext_autodoc_configs.py",
+    "sphinx/ext/autodoc/__init__.py",
+    "tests/test_util_inspect.py"
+   ],
+   "field": [
+    "tests/test_ext_autodoc_configs.py",
+    "tests/roots/test-ext-autodoc/target/typehints.py",
+    "doc/usage/extensions/example_numpy.py",
+    "doc/usage/extensions/example_google.py",
+    "tests/test_util_inspect.py"
+   ],
+   "det4_layer": [
+    "tests/roots/test-ext-autodoc/target/typehints.py",
+    "tests/test_ext_autodoc_configs.py",
+    "sphinx/ext/autodoc/__init__.py",
+    "sphinx/ext/autodoc/__init__.py",
+    "sphinx/util/logging.py"
+   ],
+   "repo_py_bytes": 3805411,
+   "evidence_bytes": 993,
+   "evidence": [
+    "sphinx/jinja2glue.py:103:warning",
+    "sphinx/jinja2glue.py:40:_todim",
+    "sphinx/jinja2glue.py:33:_toint"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "sphinx-doc__sphinx-11445",
+   "repo": "sphinx-doc/sphinx",
+   "gold": [
+    "sphinx/util/rst.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sphinx/application.py",
+    "sphinx/addnodes.py",
+    "tests/test_util_rst.py",
+    "tests/test_ext_intersphinx.py",
+    "sphinx/cmd/quickstart.py"
+   ],
+   "field": [
+    "doc/conf.py",
+    "sphinx/application.py",
+    "sphinx/cmd/quickstart.py",
+    "sphinx/ext/autosummary/__init__.py",
+    "tests/test_ext_intersphinx.py"
+   ],
+   "det4_layer": [
+    "tests/test_util_rst.py",
+    "tests/test_parser.py",
+    "tests/test_util_rst.py",
+    "tests/test_util_rst.py",
+    "sphinx/util/rst.py"
+   ],
+   "repo_py_bytes": 3827482,
+   "evidence_bytes": 2687,
+   "evidence": [
+    "sphinx/application.py:675:setup",
+    "sphinx/application.py:1098:add_latex_package",
+    "sphinx/application.py:695:add_role"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "sphinx-doc__sphinx-7686",
+   "repo": "sphinx-doc/sphinx",
+   "gold": [
+    "sphinx/ext/autosummary/generate.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "doc/conf.py",
+    "sphinx/ext/autosummary/__init__.py",
+    "sphinx/addnodes.py",
+    "sphinx/ext/autosummary/generate.py",
+    "tests/test_ext_autosummary.py"
+   ],
+   "field": [
+    "sphinx/ext/autosummary/generate.py",
+    "sphinx/ext/autosummary/__init__.py",
+    "tests/test_ext_autosummary.py",
+    "sphinx/ext/apidoc.py",
+    "tests/test_ext_apidoc.py"
+   ],
+   "det4_layer": [
+    "tests/test_ext_autosummary.py",
+    "sphinx/ext/autosummary/__init__.py",
+    "sphinx/ext/autosummary/generate.py",
+    "sphinx/ext/autosummary/generate.py",
+    "tests/roots/test-ext-autosummary-imported_members/autosummary_dummy_package/autosummary_dummy_module.py"
+   ],
+   "repo_py_bytes": 3695836,
+   "evidence_bytes": 1543,
+   "evidence": [
+    "doc/conf.py:144:setup",
+    "doc/conf.py:129:parse_event"
+   ],
+   "det5_at1": false,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "sphinx-doc__sphinx-7738",
+   "repo": "sphinx-doc/sphinx",
+   "gold": [
+    "sphinx/ext/napoleon/docstring.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "doc/conf.py",
+    "sphinx/__init__.py",
+    "sphinx/ext/inheritance_diagram.py",
+    "utils/__init__.py",
+    "sphinx/ext/napoleon/__init__.py"
+   ],
+   "field": [
+    "sphinx/ext/napoleon/__init__.py",
+    "sphinx/application.py",
+    "doc/usage/extensions/example_google.py",
+    "sphinx/cmd/quickstart.py",
+    "doc/usage/extensions/example_numpy.py"
+   ],
+   "det4_layer": [
+    "sphinx/ext/napoleon/__init__.py",
+    "tests/test_ext_autodoc.py",
+    "sphinx/ext/napoleon/__init__.py",
+    "tests/test_markup.py",
+    "tests/test_ext_autodoc.py"
+   ],
+   "repo_py_bytes": 3704131,
+   "evidence_bytes": 1543,
+   "evidence": [
+    "doc/conf.py:144:setup",
+    "doc/conf.py:129:parse_event"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "sphinx-doc__sphinx-7975",
+   "repo": "sphinx-doc/sphinx",
+   "gold": [
+    "sphinx/environment/adapters/indexentries.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sphinx/environment/adapters/indexentries.py",
+    "sphinx/domains/__init__.py",
+    "tests/test_ext_napoleon_docstring.py",
+    "sphinx/writers/texinfo.py",
+    "sphinx/builders/html/__init__.py"
+   ],
+   "field": [
+    "sphinx/environment/adapters/indexentries.py",
+    "sphinx/domains/__init__.py",
+    "sphinx/writers/texinfo.py",
+    "sphinx/roles.py",
+    "doc/usage/extensions/example_google.py"
+   ],
+   "det4_layer": [
+    "tests/test_ext_napoleon_docstring.py",
+    "tests/test_ext_napoleon_docstring.py",
+    "sphinx/environment/adapters/indexentries.py",
+    "sphinx/domains/__init__.py",
+    "sphinx/builders/html/__init__.py"
+   ],
+   "repo_py_bytes": 3781126,
+   "evidence_bytes": 3411,
+   "evidence": [
+    "sphinx/environment/adapters/indexentries.py:38:add_entry",
+    "sphinx/environment/adapters/indexentries.py:92:keyfunc0",
+    "sphinx/environment/adapters/indexentries.py:28:IndexEntries"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": true,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "sympy__sympy-11400",
+   "repo": "sympy/sympy",
+   "gold": [
+    "sympy/printing/ccode.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sympy/printing/ccode.py",
+    "sympy/functions/elementary/trigonometric.py",
+    "sympy/functions/elementary/piecewise.py",
+    "sympy/functions/special/spherical_harmonics.py",
+    "sympy/physics/optics/gaussopt.py"
+   ],
+   "field": [
+    "sympy/integrals/meijerint.py",
+    "sympy/functions/special/spherical_harmonics.py",
+    "sympy/integrals/manualintegrate.py",
+    "sympy/printing/octave.py",
+    "sympy/printing/tests/test_octave.py"
+   ],
+   "det4_layer": [
+    "sympy/functions/special/spherical_harmonics.py",
+    "sympy/functions/elementary/tests/test_trigonometric.py",
+    "examples/intermediate/partial_differential_eqs.py",
+    "sympy/integrals/manualintegrate.py",
+    "sympy/stats/tests/test_continuous_rv.py"
+   ],
+   "repo_py_bytes": 14917294,
+   "evidence_bytes": 6423,
+   "evidence": [
+    "sympy/printing/ccode.py:283:ccode",
+    "sympy/printing/ccode.py:216:_print_ITE",
+    "sympy/printing/ccode.py:184:_print_Piecewise"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "sympy__sympy-11870",
+   "repo": "sympy/sympy",
+   "gold": [
+    "sympy/functions/elementary/trigonometric.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sympy/functions/elementary/trigonometric.py",
+    "sympy/matrices/expressions/matexpr.py",
+    "sympy/simplify/trigsimp.py",
+    "sympy/physics/quantum/qft.py",
+    "sympy/simplify/tests/test_trigsimp.py"
+   ],
+   "field": [
+    "sympy/simplify/trigsimp.py",
+    "sympy/integrals/tests/test_transforms.py",
+    "sympy/simplify/tests/test_trigsimp.py",
+    "sympy/core/expr.py",
+    "sympy/integrals/meijerint.py"
+   ],
+   "det4_layer": [
+    "sympy/simplify/trigsimp.py",
+    "sympy/simplify/tests/test_trigsimp.py",
+    "sympy/simplify/trigsimp.py",
+    "sympy/simplify/tests/test_trigsimp.py",
+    "sympy/functions/special/error_functions.py"
+   ],
+   "repo_py_bytes": 22950812,
+   "evidence_bytes": 905,
+   "evidence": [
+    "sympy/functions/elementary/trigonometric.py:1121:_eval_rewrite_as_exp",
+    "sympy/functions/elementary/trigonometric.py:1368:_eval_rewrite_as_exp",
+    "sympy/functions/elementary/trigonometric.py:373:_eval_rewrite_as_exp"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "sympy__sympy-11897",
+   "repo": "sympy/sympy",
+   "gold": [
+    "sympy/printing/latex.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sympy/printing/latex.py",
+    "sympy/solvers/solveset.py",
+    "sympy/assumptions/ask.py",
+    "sympy/interactive/printing.py",
+    "sympy/physics/vector/printing.py"
+   ],
+   "field": [
+    "sympy/interactive/printing.py",
+    "sympy/printing/latex.py",
+    "sympy/physics/vector/printing.py",
+    "sympy/interactive/session.py",
+    "doc/src/conf.py"
+   ],
+   "det4_layer": [
+    "sympy/interactive/printing.py",
+    "sympy/physics/vector/printing.py",
+    "sympy/printing/precedence.py",
+    "sympy/printing/latex.py",
+    "sympy/printing/latex.py"
+   ],
+   "repo_py_bytes": 15202838,
+   "evidence_bytes": 8086,
+   "evidence": [
+    "sympy/printing/latex.py:675:_print_Function",
+    "sympy/printing/latex.py:2026:latex",
+    "sympy/printing/latex.py:2154:print_latex"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "sympy__sympy-12171",
+   "repo": "sympy/sympy",
+   "gold": [
+    "sympy/printing/mathematica.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sympy/printing/mathematica.py",
+    "sympy/core/function.py",
+    "sympy/printing/str.py",
+    "sympy/printing/printer.py",
+    "sympy/physics/vector/printing.py"
+   ],
+   "field": [
+    "sympy/core/function.py",
+    "sympy/physics/vector/printing.py",
+    "sympy/printing/mathematica.py",
+    "sympy/printing/theanocode.py",
+    "sympy/printing/printer.py"
+   ],
+   "det4_layer": [
+    "sympy/printing/printer.py",
+    "sympy/printing/mathematica.py",
+    "sympy/printing/fcode.py",
+    "sympy/printing/printer.py",
+    "sympy/printing/fcode.py"
+   ],
+   "repo_py_bytes": 15313386,
+   "evidence_bytes": 1031,
+   "evidence": [
+    "sympy/printing/mathematica.py:71:_print_Mul",
+    "sympy/printing/mathematica.py:113:mathematica_code",
+    "sympy/printing/mathematica.py:37:MCodePrinter"
+   ],
+   "det5_at1": true,
+   "det5_at5": true,
+   "field_at1": false,
+   "field_at5": true,
+   "det4_layer_at1": false,
+   "det4_layer_at5": true
+  },
+  {
+   "instance": "sympy__sympy-12236",
+   "repo": "sympy/sympy",
+   "gold": [
+    "sympy/polys/domains/polynomialring.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sympy/physics/quantum/state.py",
+    "sympy/physics/quantum/qasm.py",
+    "sympy/simplify/traversaltools.py",
+    "sympy/interactive/session.py",
+    "sympy/core/relational.py"
+   ],
+   "field": [
+    "sympy/core/relational.py",
+    "sympy/utilities/autowrap.py",
+    "sympy/utilities/runtests.py",
+    "sympy/integrals/integrals.py",
+    "sympy/utilities/codegen.py"
+   ],
+   "det4_layer": [
+    "sympy/core/tests/test_subs.py",
+    "sympy/interactive/session.py",
+    "sympy/interactive/printing.py",
+    "release/fabfile.py",
+    "doc/ext/numpydoc.py"
+   ],
+   "repo_py_bytes": 15315829,
+   "evidence_bytes": 3259,
+   "evidence": [
+    "sympy/physics/quantum/state.py:910:normalize",
+    "sympy/physics/quantum/state.py:403:and",
+    "sympy/physics/quantum/state.py:720:__call__"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  },
+  {
+   "instance": "sympy__sympy-12419",
+   "repo": "sympy/sympy",
+   "gold": [
+    "sympy/matrices/expressions/matexpr.py"
+   ],
+   "locatable": true,
+   "det5": [
+    "sympy/assumptions/ask.py",
+    "sympy/concrete/summations.py",
+    "sympy/assumptions/assume.py",
+    "sympy/core/tests/test_facts.py",
+    "sympy/assumptions/tests/test_matrices.py"
+   ],
+   "field": [
+    "sympy/assumptions/ask.py",
+    "sympy/assumptions/handlers/matrices.py",
+    "sympy/assumptions/tests/test_matrices.py",
+    "sympy/matrices/matrices.py",
+    "sympy/matrices/expressions/matmul.py"
+   ],
+   "det4_layer": [
+    "sympy/physics/quantum/identitysearch.py",
+    "sympy/assumptions/tests/test_matrices.py",
+    "sympy/matrices/expressions/trace.py",
+    "sympy/physics/quantum/identitysearch.py",
+    "sympy/assumptions/ask.py"
+   ],
+   "repo_py_bytes": 15372037,
+   "evidence_bytes": 2420,
+   "evidence": [
+    "sympy/assumptions/ask.py:1028:integer_elements",
+    "sympy/assumptions/ask.py:831:unitary",
+    "sympy/assumptions/ask.py:796:orthogonal"
+   ],
+   "det5_at1": false,
+   "det5_at5": false,
+   "field_at1": false,
+   "field_at5": false,
+   "det4_layer_at1": false,
+   "det4_layer_at5": false
+  }
+ ],
+ "chain_intact": true,
+ "srcx5_all_pass": true
+}

@@ -1,0 +1,606 @@
+{
+ "head": "7aec480792d4147882076a138eebf588dbb8c10c41bbbf899906aff17f1f4c2b",
+ "records": 27,
+ "rows": [
+  {
+   "repo": "521xueweihan_HelloGitHub",
+   "answers_A": {
+    "A1": "260",
+    "A2": "README.md",
+    "A3": "10518f58df8ff9af85faab422975f7e124e310d9",
+    "A4": "6251",
+    "A5": "23",
+    "A6": "none"
+   },
+   "reference_A": {
+    "A1": "260",
+    "A2": "README.md",
+    "A3": "10518f58df8ff9af85faab422975f7e124e310d9",
+    "A4": "6251",
+    "A5": "23",
+    "A6": "none"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 275317
+  },
+  {
+   "repo": "AUTOMATIC1111_stable-diffusion-webui",
+   "answers_A": {
+    "A1": "105",
+    "A2": "CHANGELOG.md",
+    "A3": "82a973c04367123ae98bd9abdf80d9eda9b910e2",
+    "A4": "97085",
+    "A5": "19",
+    "A6": "1457754386456039688ccf0f6268dfcc2a94587c"
+   },
+   "reference_A": {
+    "A1": "105",
+    "A2": "CHANGELOG.md",
+    "A3": "82a973c04367123ae98bd9abdf80d9eda9b910e2",
+    "A4": "97085",
+    "A5": "19",
+    "A6": "1457754386456039688ccf0f6268dfcc2a94587c"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 294051
+  },
+  {
+   "repo": "Comfy-Org_ComfyUI",
+   "answers_A": {
+    "A1": "38",
+    "A2": "requirements.txt",
+    "A3": "cfde5760058684ca4984118ebdb8e14a202ab6c0",
+    "A4": "530",
+    "A5": "8",
+    "A6": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+   },
+   "reference_A": {
+    "A1": "38",
+    "A2": "requirements.txt",
+    "A3": "cfde5760058684ca4984118ebdb8e14a202ab6c0",
+    "A4": "530",
+    "A5": "8",
+    "A6": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 257290
+  },
+  {
+   "repo": "D4Vinci_Scrapling",
+   "answers_A": {
+    "A1": "358",
+    "A2": "README.md",
+    "A3": "96d6aa5060e98cb1bebfceb96c95a7d947caebfa",
+    "A4": "37641",
+    "A5": "22",
+    "A6": "41615aad07eb42df7f09997f207950098e853a68"
+   },
+   "reference_A": {
+    "A1": "358",
+    "A2": "README.md",
+    "A3": "96d6aa5060e98cb1bebfceb96c95a7d947caebfa",
+    "A4": "37641",
+    "A5": "22",
+    "A6": "41615aad07eb42df7f09997f207950098e853a68"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 241348
+  },
+  {
+   "repo": "EbookFoundation_free-programming-books",
+   "answers_A": {
+    "A1": "21",
+    "A2": "books/free-programming-books-subjects.md",
+    "A3": "1f0f0d2e34a634cf1051e72a8667ddb8c9b484ef",
+    "A4": "112354",
+    "A5": "0",
+    "A6": "10fabd90118f7ce38bb2e4753e105e744442a429"
+   },
+   "reference_A": {
+    "A1": "21",
+    "A2": "books/free-programming-books-subjects.md",
+    "A3": "1f0f0d2e34a634cf1051e72a8667ddb8c9b484ef",
+    "A4": "112354",
+    "A5": "0",
+    "A6": "10fabd90118f7ce38bb2e4753e105e744442a429"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 234621
+  },
+  {
+   "repo": "Graphify-Labs_graphify",
+   "answers_A": {
+    "A1": "78",
+    "A2": "ARCHITECTURE.md",
+    "A3": "f14ef413f37a081b18b8ceb0a2ebd04da3fa5840",
+    "A4": "44893",
+    "A5": "19",
+    "A6": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+   },
+   "reference_A": {
+    "A1": "78",
+    "A2": "ARCHITECTURE.md",
+    "A3": "f14ef413f37a081b18b8ceb0a2ebd04da3fa5840",
+    "A4": "44893",
+    "A5": "19",
+    "A6": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 1018958
+  },
+  {
+   "repo": "NousResearch_hermes-agent",
+   "answers_A": {
+    "A1": "68",
+    "A2": "apps/shared/src/json-rpc-gateway.ts",
+    "A3": "918067c30a612a93c8b738580b7afc3d56a35f61",
+    "A4": "44641",
+    "A5": "14",
+    "A6": "75410e73319c72cd3e991a501c5455eb78f38375"
+   },
+   "reference_A": {
+    "A1": "68",
+    "A2": "apps/shared/src/json-rpc-gateway.ts",
+    "A3": "918067c30a612a93c8b738580b7afc3d56a35f61",
+    "A4": "44641",
+    "A5": "14",
+    "A6": "75410e73319c72cd3e991a501c5455eb78f38375"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 4298482
+  },
+  {
+   "repo": "Significant-Gravitas_AutoGPT",
+   "answers_A": {
+    "A1": "188",
+    "A2": "local_executor/README.md",
+    "A3": "1eec9aca1f265ebc1dcf2666ac7c66828890ee50",
+    "A4": "21679",
+    "A5": "20",
+    "A6": "b75444a0b0ab429be2e070d104208b507c2294ac"
+   },
+   "reference_A": {
+    "A1": "188",
+    "A2": "local_executor/README.md",
+    "A3": "1eec9aca1f265ebc1dcf2666ac7c66828890ee50",
+    "A4": "21679",
+    "A5": "20",
+    "A6": "b75444a0b0ab429be2e070d104208b507c2294ac"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 1341642
+  },
+  {
+   "repo": "TheAlgorithms_Python",
+   "answers_A": {
+    "A1": "32",
+    "A2": ".pre-commit-config.yaml",
+    "A3": "574d100b7181956e9c8384552fd078165e4cc326",
+    "A4": "1748",
+    "A5": "1",
+    "A6": "de631c3ef33374d91a78dca3a656806e4e3bb890"
+   },
+   "reference_A": {
+    "A1": "32",
+    "A2": ".pre-commit-config.yaml",
+    "A3": "574d100b7181956e9c8384552fd078165e4cc326",
+    "A4": "1748",
+    "A5": "1",
+    "A6": "de631c3ef33374d91a78dca3a656806e4e3bb890"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 256800
+  },
+  {
+   "repo": "anthropics_skills",
+   "answers_A": {
+    "A1": "200",
+    "A2": "skills/claude-api/SKILL.md",
+    "A3": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "A4": "114980",
+    "A5": "25",
+    "A6": "none"
+   },
+   "reference_A": {
+    "A1": "200",
+    "A2": "skills/claude-api/SKILL.md",
+    "A3": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "A4": "114980",
+    "A5": "25",
+    "A6": "none"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 264123
+  },
+  {
+   "repo": "donnemartin_system-design-primer",
+   "answers_A": {
+    "A1": "7",
+    "A2": "README.md",
+    "A3": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+    "A4": "109830",
+    "A5": "0",
+    "A6": "5a04d642d61db37868f7485fa0fbcc96d8916919"
+   },
+   "reference_A": {
+    "A1": "7",
+    "A2": "README.md",
+    "A3": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+    "A4": "109830",
+    "A5": "0",
+    "A6": "5a04d642d61db37868f7485fa0fbcc96d8916919"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 155801
+  },
+  {
+   "repo": "github_spec-kit",
+   "answers_A": {
+    "A1": "61",
+    "A2": "extensions/catalog.community.json",
+    "A3": "60030bf44efd65bc7e2472be093221be6fefe81e",
+    "A4": "286106",
+    "A5": "11",
+    "A6": "28a50fa22639e32febe14e4ffc7a732b0ba8c90a"
+   },
+   "reference_A": {
+    "A1": "61",
+    "A2": "extensions/catalog.community.json",
+    "A3": "60030bf44efd65bc7e2472be093221be6fefe81e",
+    "A4": "286106",
+    "A5": "11",
+    "A6": "28a50fa22639e32febe14e4ffc7a732b0ba8c90a"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 533244
+  },
+  {
+   "repo": "harry0703_MoneyPrinterTurbo",
+   "answers_A": {
+    "A1": "91",
+    "A2": "config.example.toml",
+    "A3": "0be66770674d811ae742798444a69544a29512fb",
+    "A4": "44663",
+    "A5": "21",
+    "A6": "3b409c921f64304a971ca0a0e595c5bb459ac903"
+   },
+   "reference_A": {
+    "A1": "91",
+    "A2": "config.example.toml",
+    "A3": "0be66770674d811ae742798444a69544a29512fb",
+    "A4": "44663",
+    "A5": "21",
+    "A6": "3b409c921f64304a971ca0a0e595c5bb459ac903"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 495417
+  },
+  {
+   "repo": "huggingface_transformers",
+   "answers_A": {
+    "A1": "278",
+    "A2": "tests/generation/test_continuous_batching.py",
+    "A3": "4f428dd6e41c4f76c9229084236006475246fbf7",
+    "A4": "161000",
+    "A5": "15",
+    "A6": "68b7d66c97d66c58de883ed0c451af2b3183e6f3"
+   },
+   "reference_A": {
+    "A1": "278",
+    "A2": "tests/generation/test_continuous_batching.py",
+    "A3": "4f428dd6e41c4f76c9229084236006475246fbf7",
+    "A4": "161000",
+    "A5": "15",
+    "A6": "68b7d66c97d66c58de883ed0c451af2b3183e6f3"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 1107069
+  },
+  {
+   "repo": "krahets_hello-algo",
+   "answers_A": {
+    "A1": "10867",
+    "A2": ".github/pr-notes/thanks.md",
+    "A3": "12408e421ba85b2ddbde2bb1a567674ddf7648ec",
+    "A4": "absent",
+    "A5": "17",
+    "A6": "cbe5ad1670406e4402217edfb82d2c56af7e8631"
+   },
+   "reference_A": {
+    "A1": "10867",
+    "A2": ".github/pr-notes/thanks.md",
+    "A3": "12408e421ba85b2ddbde2bb1a567674ddf7648ec",
+    "A4": "absent",
+    "A5": "17",
+    "A6": "cbe5ad1670406e4402217edfb82d2c56af7e8631"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 2151889
+  },
+  {
+   "repo": "langchain-ai_langchain",
+   "answers_A": {
+    "A1": "93",
+    "A2": "libs/partners/anthropic/langchain_anthropic/chat_models.py",
+    "A3": "9aefe8917189c25acaf7bccefffa3efbd7dbaa19",
+    "A4": "154270",
+    "A5": "23",
+    "A6": "3957738673765912ca83a0048f833e095d61e087"
+   },
+   "reference_A": {
+    "A1": "93",
+    "A2": "libs/partners/anthropic/langchain_anthropic/chat_models.py",
+    "A3": "9aefe8917189c25acaf7bccefffa3efbd7dbaa19",
+    "A4": "154270",
+    "A5": "23",
+    "A6": "3957738673765912ca83a0048f833e095d61e087"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 470084
+  },
+  {
+   "repo": "langflow-ai_langflow",
+   "answers_A": {
+    "A1": "644",
+    "A2": "pyproject.toml",
+    "A3": "177862efbb9164d6554d4f7dd42883eb82e63d2d",
+    "A4": "24212",
+    "A5": "13",
+    "A6": "ee3d6be71bdd1b5e4cc5b85da4a4aabc7bfe3347"
+   },
+   "reference_A": {
+    "A1": "644",
+    "A2": "pyproject.toml",
+    "A3": "177862efbb9164d6554d4f7dd42883eb82e63d2d",
+    "A4": "24212",
+    "A5": "13",
+    "A6": "ee3d6be71bdd1b5e4cc5b85da4a4aabc7bfe3347"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 1368086
+  },
+  {
+   "repo": "langgenius_dify",
+   "answers_A": {
+    "A1": "532",
+    "A2": "api/.importlinter",
+    "A3": "1ed9ed6bdb7f8330f2a6938c016d7b359fa22b2f",
+    "A4": "75581",
+    "A5": "9",
+    "A6": "329ee302875f292fdd11e12e830562d0be9ade1c"
+   },
+   "reference_A": {
+    "A1": "532",
+    "A2": "api/.importlinter",
+    "A3": "1ed9ed6bdb7f8330f2a6938c016d7b359fa22b2f",
+    "A4": "75581",
+    "A5": "9",
+    "A6": "329ee302875f292fdd11e12e830562d0be9ade1c"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 1691809
+  },
+  {
+   "repo": "microsoft_markitdown",
+   "answers_A": {
+    "A1": "125",
+    "A2": "packages/markitdown/tests/test_module_misc.py",
+    "A3": "946451657e8d93bb1fa6dacea90cae47e6a083d3",
+    "A4": "39239",
+    "A5": "24",
+    "A6": "9e841e7a26e4eb057b24511e7b92d42b257a80e5"
+   },
+   "reference_A": {
+    "A1": "125",
+    "A2": "packages/markitdown/tests/test_module_misc.py",
+    "A3": "946451657e8d93bb1fa6dacea90cae47e6a083d3",
+    "A4": "39239",
+    "A5": "24",
+    "A6": "9e841e7a26e4eb057b24511e7b92d42b257a80e5"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 145280
+  },
+  {
+   "repo": "nextlevelbuilder_ui-ux-pro-max-skill",
+   "answers_A": {
+    "A1": "104",
+    "A2": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-thresholds.json",
+    "A3": "d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f",
+    "A4": "6103",
+    "A5": "17",
+    "A6": "1e71cbf26660f31903807d099fe902c098fc7e4c"
+   },
+   "reference_A": {
+    "A1": "104",
+    "A2": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-thresholds.json",
+    "A3": "d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f",
+    "A4": "6103",
+    "A5": "17",
+    "A6": "1e71cbf26660f31903807d099fe902c098fc7e4c"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 149181
+  },
+  {
+   "repo": "openai_whisper",
+   "answers_A": {
+    "A1": "22",
+    "A2": ".github/workflows/python-publish.yml",
+    "A3": "cba3768142a28276a90f14907e4900372c0c3ee0",
+    "A4": "1174",
+    "A5": "10",
+    "A6": "d25552598bb9c5400612159ed4bab92ce12a5ce5"
+   },
+   "reference_A": {
+    "A1": "22",
+    "A2": ".github/workflows/python-publish.yml",
+    "A3": "cba3768142a28276a90f14907e4900372c0c3ee0",
+    "A4": "1174",
+    "A5": "10",
+    "A6": "d25552598bb9c5400612159ed4bab92ce12a5ce5"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 59728
+  },
+  {
+   "repo": "practical-tutorials_project-based-learning",
+   "answers_A": {
+    "A1": "17",
+    "A2": ".github/link-rot-state.json",
+    "A3": "d5481a6234a87c328beea13df74b486cdf13ac88",
+    "A4": "119877",
+    "A5": "25",
+    "A6": "3632221e90963ae21a4e5b75db7feda0cb8a8bbe"
+   },
+   "reference_A": {
+    "A1": "17",
+    "A2": ".github/link-rot-state.json",
+    "A3": "d5481a6234a87c328beea13df74b486cdf13ac88",
+    "A4": "119877",
+    "A5": "25",
+    "A6": "3632221e90963ae21a4e5b75db7feda0cb8a8bbe"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 141283
+  },
+  {
+   "repo": "sherlock-project_sherlock",
+   "answers_A": {
+    "A1": "18",
+    "A2": "docs/README.md",
+    "A3": "99f2942fd35304af7f0e0e11664b694bd00da378",
+    "A4": "5607",
+    "A5": "2",
+    "A6": "68306590d99e5c1e91fdb33d87228174b42b9558"
+   },
+   "reference_A": {
+    "A1": "18",
+    "A2": "docs/README.md",
+    "A3": "99f2942fd35304af7f0e0e11664b694bd00da378",
+    "A4": "5607",
+    "A5": "2",
+    "A6": "68306590d99e5c1e91fdb33d87228174b42b9558"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 60230
+  },
+  {
+   "repo": "vinta_awesome-python",
+   "answers_A": {
+    "A1": "37",
+    "A2": "README.md",
+    "A3": "feb53a69fccd4f9800c7d071e68ce6e01426e010",
+    "A4": "84972",
+    "A5": "17",
+    "A6": "81901d37c3942e47506e20cdebbaf531615e43de"
+   },
+   "reference_A": {
+    "A1": "37",
+    "A2": "README.md",
+    "A3": "feb53a69fccd4f9800c7d071e68ce6e01426e010",
+    "A4": "84972",
+    "A5": "17",
+    "A6": "81901d37c3942e47506e20cdebbaf531615e43de"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 146852
+  },
+  {
+   "repo": "yt-dlp_yt-dlp",
+   "answers_A": {
+    "A1": "46",
+    "A2": "yt_dlp/extractor/youtube/_video.py",
+    "A3": "8a9aca7067428e6f51179854f51da86d2c8dfab9",
+    "A4": "223396",
+    "A5": "24",
+    "A6": "68a49daad8ff7e35068f2b7a97d643aab440eaec"
+   },
+   "reference_A": {
+    "A1": "46",
+    "A2": "yt_dlp/extractor/youtube/_video.py",
+    "A3": "8a9aca7067428e6f51179854f51da86d2c8dfab9",
+    "A4": "223396",
+    "A5": "24",
+    "A6": "68a49daad8ff7e35068f2b7a97d643aab440eaec"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 1049434
+  },
+  {
+   "repo": "ytdl-org_youtube-dl",
+   "answers_A": {
+    "A1": "14",
+    "A2": "youtube_dl/extractor/youtube.py",
+    "A3": "dd9405e0ee3f18a57ec219503b43f62bb7b21768",
+    "A4": "201639",
+    "A5": "22",
+    "A6": "68a49daad8ff7e35068f2b7a97d643aab440eaec"
+   },
+   "reference_A": {
+    "A1": "14",
+    "A2": "youtube_dl/extractor/youtube.py",
+    "A3": "dd9405e0ee3f18a57ec219503b43f62bb7b21768",
+    "A4": "201639",
+    "A5": "22",
+    "A6": "68a49daad8ff7e35068f2b7a97d643aab440eaec"
+   },
+   "A_answered": 6,
+   "A_correct": 6,
+   "B_answered": 0,
+   "layer_bytes_read": 697175
+  }
+ ],
+ "chain_intact": true,
+ "srcx5_all_pass": true
+}

@@ -1,0 +1,2244 @@
+{
+ "head": "5a6dfbaabd745f34b4e8f2243ac016af36f4c2988c0a5f1d81bc2530a923096c",
+ "records": 27,
+ "rows": [
+  {
+   "repo": "PennyLaneAI/pennylane",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 3,
+   "rsos_at5": 8,
+   "ablation_at1": 4,
+   "ablation_at5": 8,
+   "field_at1": 6,
+   "field_at5": 10,
+   "members": 20599,
+   "repo_py_bytes": 14059902,
+   "evidence_bytes_median": 10641,
+   "top5": [
+    [
+     "pennylane/transforms/core/transform.py",
+     "pennylane/interfaces/execution.py",
+     "pennylane/devices/qubit/preprocess.py",
+     "pennylane/interfaces/jax.py",
+     "pennylane/interfaces/tensorflow_autograph.py"
+    ],
+    [
+     "pennylane/gradients/parameter_shift_cv.py",
+     "tests/devices/test_lightning_qubit.py",
+     "pennylane/qnode.py",
+     "pennylane/gradients/parameter_shift.py",
+     "pennylane/interfaces/tensorflow_autograph.py"
+    ],
+    [
+     "pennylane/__init__.py",
+     "pennylane/pauli/pauli_arithmetic.py",
+     "pennylane/pauli/pauli_arithmetic.py",
+     "pennylane/operation.py",
+     "pennylane/operation.py"
+    ],
+    [
+     "pennylane/fourier/coefficients.py",
+     "pennylane/fourier/qnode_spectrum.py",
+     "pennylane/fourier/qnode_spectrum.py",
+     "pennylane/fourier/qnode_spectrum.py",
+     "pennylane/fourier/circuit_spectrum.py"
+    ],
+    [
+     "pennylane/fourier/reconstruct.py",
+     "pennylane/fourier/reconstruct.py",
+     "pennylane/fourier/coefficients.py",
+     "pennylane/io.py",
+     "pennylane/fourier/reconstruct.py"
+    ],
+    [
+     "pennylane/measurements/mid_measure.py",
+     "pennylane/measurements/mid_measure.py",
+     "pennylane/measurements/mid_measure.py",
+     "pennylane/measurements/mid_measure.py",
+     "pennylane/measurements/mid_measure.py"
+    ],
+    [
+     "pennylane/numpy/random.py",
+     "pennylane/numpy/tensor.py",
+     "pennylane/devices/experimental/default_qubit_2.py",
+     "pennylane/numpy/random.py",
+     "pennylane/_device.py"
+    ],
+    [
+     "pennylane/math/multi_dispatch.py",
+     "pennylane/numpy/tensor.py",
+     "pennylane/math/utils.py",
+     "pennylane/typing.py",
+     "pennylane/math/multi_dispatch.py"
+    ],
+    [
+     "pennylane/measurements/__init__.py",
+     "pennylane/devices/experimental/device_api.py",
+     "tests/interfaces/default_qubit_2_integration/test_autograd_qnode_default_qubit_2.py",
+     "tests/interfaces/default_qubit_2_integration/test_tensorflow_qnode_default_qubit_2.py",
+     "tests/interfaces/test_tensorflow_qnode.py"
+    ],
+    [
+     "pennylane/operation.py",
+     "pennylane/qchem/openfermion_obs.py",
+     "pennylane/qchem/convert.py",
+     "pennylane/io.py",
+     "pennylane/qchem/convert.py"
+    ]
+   ]
+  },
+  {
+   "repo": "bridgecrewio/checkov",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 2,
+   "rsos_at5": 4,
+   "ablation_at1": 2,
+   "ablation_at5": 4,
+   "field_at1": 3,
+   "field_at5": 4,
+   "members": 1321,
+   "repo_py_bytes": 572094,
+   "evidence_bytes_median": 4063,
+   "top5": [
+    [
+     "checkov/kubernetes/runner.py",
+     "checkov/terraform/runner.py",
+     "checkov/cloudformation/runner.py",
+     "checkov/main.py",
+     "checkov/common/checks/base_check.py"
+    ],
+    [
+     "checkov/terraform/checks/resource/gcp/GoogleCloudDNSKeySpecsRSASHA1.py",
+     "tests/terraform/checks/resource/azure/test_AKSLoggingEnabled.py",
+     "tests/terraform/checks/resource/azure/test_AKSRbacEnabled.py",
+     "tests/terraform/checks/resource/azure/test_AKSApiServerAuthorizedIpRanges.py",
+     "tests/terraform/checks/resource/azure/test_AKSNetworkPolicy.py"
+    ],
+    [
+     "checkov/cloudformation/checks/resource/aws/ECRPolicy.py",
+     "checkov/terraform/checks/resource/aws/ECRPolicy.py",
+     "checkov/terraform/checks/resource/base_resource_check.py",
+     "checkov/cloudformation/checks/resource/base_resource_check.py",
+     "checkov/terraform/checks/resource/aws/ECRImageScanning.py"
+    ],
+    [
+     "checkov/terraform/checks/resource/aws/IAMAdminPolicyDocument.py",
+     "checkov/terraform/checks/resource/aws/IAMStarActionPolicyDocument.py",
+     "checkov/terraform/checks/resource/aws/IAMPolicyAttachedToGroupOrRoles.py",
+     "checkov/terraform/checks/resource/aws/PasswordPolicyExpiration.py",
+     "checkov/terraform/checks/resource/aws/PasswordPolicyNumber.py"
+    ],
+    [
+     "checkov/terraform/checks/resource/gcp/GoogleCloudSqlDatabaseRequireSsl.py",
+     "checkov/terraform/checks/resource/gcp/GoogleCloudSqlDatabasePublicallyAccessible.py",
+     "checkov/terraform/checks/resource/gcp/GoogleCloudSqlBackupConfiguration.py",
+     "checkov/terraform/checks/resource/azure/AKSApiServerAuthorizedIpRanges.py",
+     "checkov/cloudformation/checks/resource/aws/SecurityGroupRuleDescription.py"
+    ],
+    [
+     "checkov/terraform/checks/resource/aws/IAMAdminPolicyDocument.py",
+     "checkov/terraform/checks/resource/aws/IAMStarActionPolicyDocument.py",
+     "checkov/cloudformation/checks/resource/aws/CloudtrailLogValidation.py",
+     "checkov/terraform/checks/resource/aws/IAMRoleAllowsPublicAssume.py",
+     "checkov/terraform/checks/resource/aws/IAMRoleAllowAssumeFromAccount.py"
+    ],
+    [
+     "checkov/common/runners/base_runner.py",
+     "checkov/runner_filter.py",
+     "checkov/terraform/runner.py",
+     "checkov/common/runners/runner_registry.py",
+     "tests/cloudformation/checks/resource/aws/test_CloudtrailLogValidation.py"
+    ],
+    [
+     "checkov/terraform/checks/resource/base_resource_value_check.py",
+     "checkov/cloudformation/checks/resource/aws/CloudtrailLogValidation.py",
+     "checkov/terraform/checks/resource/gcp/GoogleCloudSqlDatabaseRequireSsl.py",
+     "checkov/terraform/checks/resource/gcp/GoogleCloudSqlDatabasePublicallyAccessible.py",
+     "checkov/terraform/checks/resource/aws/LaunchConfigurationEBSEncryption.py"
+    ],
+    [
+     "checkov/terraform/checks/resource/aws/APIGatewayAuthorization.py",
+     "checkov/terraform/checks/resource/azure/AKSApiServerAuthorizedIpRanges.py",
+     "checkov/main.py",
+     "checkov/terraform/checks/resource/gcp/GoogleCloudSqlBackupConfiguration.py",
+     "checkov/terraform/checks/resource/gcp/GoogleCloudDNSSECEnabled.py"
+    ],
+    [
+     "checkov/kubernetes/checks/ContainerSecurityContext.py",
+     "checkov/kubernetes/base_spec_check.py",
+     "checkov/kubernetes/checks/AllowedCapabilities.py",
+     "checkov/kubernetes/checks/MinimizeCapabilities.py",
+     "checkov/kubernetes/checks/DropCapabilities.py"
+    ]
+   ]
+  },
+  {
+   "repo": "cekit/cekit",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 4,
+   "rsos_at5": 7,
+   "ablation_at1": 5,
+   "ablation_at5": 8,
+   "field_at1": 4,
+   "field_at5": 9,
+   "members": 560,
+   "repo_py_bytes": 290402,
+   "evidence_bytes_median": 4233,
+   "top5": [
+    [
+     "cekit/generator/base.py",
+     "cekit/descriptor/osbs.py",
+     "cekit/tools.py",
+     "cekit/descriptor/osbs.py",
+     "cekit/descriptor/packages.py"
+    ],
+    [
+     "cekit/cli.py",
+     "cekit/test/behave_runner.py",
+     "cekit/cli.py",
+     "cekit/test/collector.py",
+     "cekit/test/behave_tester.py"
+    ],
+    [
+     "cekit/descriptor/packages.py",
+     "cekit/descriptor/packages.py",
+     "cekit/tools.py",
+     "cekit/tools.py",
+     "cekit/builders/docker_builder.py"
+    ],
+    [
+     "cekit/cli.py",
+     "cekit/test/behave_runner.py",
+     "cekit/test/behave_runner.py",
+     "cekit/cli.py",
+     "cekit/test/behave_tester.py"
+    ],
+    [
+     "cekit/descriptor/image.py",
+     "cekit/descriptor/module.py",
+     "cekit/descriptor/base.py",
+     "cekit/descriptor/image.py",
+     "cekit/descriptor/image.py"
+    ],
+    [
+     "tests/test_unit_tools.py",
+     "cekit/tools.py",
+     "cekit/tools.py",
+     "cekit/tools.py",
+     "cekit/builder.py"
+    ],
+    [
+     "cekit/cli.py",
+     "cekit/tools.py",
+     "cekit/builders/podman.py",
+     "cekit/builders/buildah.py",
+     "cekit/descriptor/packages.py"
+    ],
+    [
+     "cekit/builders/docker_builder.py",
+     "cekit/builders/podman.py",
+     "cekit/builders/buildah.py",
+     "cekit/cli.py",
+     "cekit/builder.py"
+    ],
+    [
+     "cekit/builders/osbs.py",
+     "cekit/builders/docker_builder.py",
+     "cekit/builders/podman.py",
+     "cekit/builders/buildah.py",
+     "cekit/cli.py"
+    ],
+    [
+     "cekit/builders/docker_builder.py",
+     "cekit/builders/podman.py",
+     "cekit/builders/buildah.py",
+     "cekit/cli.py",
+     "cekit/builders/docker_builder.py"
+    ]
+   ]
+  },
+  {
+   "repo": "docker/docker-py",
+   "questions": 10,
+   "locatable": 9,
+   "rsos_at1": 7,
+   "rsos_at5": 7,
+   "ablation_at1": 7,
+   "ablation_at5": 7,
+   "field_at1": 3,
+   "field_at5": 7,
+   "members": 2085,
+   "repo_py_bytes": 1072104,
+   "evidence_bytes_median": 6309,
+   "top5": [
+    [
+     "docker/api/daemon.py",
+     "docker/models/nodes.py",
+     "docker/models/services.py",
+     "docker/models/swarm.py",
+     "docker/api/client.py"
+    ],
+    [
+     "docker/errors.py",
+     "docker/errors.py",
+     "docker/models/containers.py",
+     "docker/models/images.py",
+     "docker/models/containers.py"
+    ],
+    [
+     "docker/api/client.py",
+     "docker/transport/sshconn.py",
+     "docker/transport/npipeconn.py",
+     "docker/transport/unixconn.py",
+     "docker/transport/basehttpadapter.py"
+    ],
+    [
+     "docker/auth.py",
+     "docker/auth.py",
+     "docker/auth.py",
+     "docker/auth.py",
+     "docker/auth.py"
+    ],
+    [
+     "docker/api/client.py",
+     "docker/transport/basehttpadapter.py",
+     "docker/transport/sshconn.py",
+     "docker/transport/npipeconn.py",
+     "docker/transport/unixconn.py"
+    ],
+    [
+     "docker/api/client.py",
+     "docker/transport/npipeconn.py",
+     "docker/transport/npipeconn.py",
+     "docker/transport/sshconn.py",
+     "docker/transport/unixconn.py"
+    ],
+    [
+     "docker/models/images.py",
+     "docker/models/resource.py",
+     "docker/models/images.py",
+     "docker/models/resource.py",
+     "docker/client.py"
+    ],
+    [
+     "docker/models/containers.py",
+     "docker/models/resource.py",
+     "docker/models/networks.py",
+     "docker/models/containers.py",
+     "docker/models/resource.py"
+    ],
+    [
+     "docker/utils/utils.py",
+     "docker/api/client.py",
+     "docker/transport/npipeconn.py",
+     "docker/transport/sshconn.py",
+     "tests/unit/utils_test.py"
+    ],
+    [
+     "docker/api/container.py",
+     "docker/models/containers.py",
+     "docker/api/container.py",
+     "tests/unit/api_test.py",
+     "docker/api/container.py"
+    ]
+   ]
+  },
+  {
+   "repo": "dwavesystems/dwave-cloud-client",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 7,
+   "rsos_at5": 8,
+   "ablation_at1": 4,
+   "ablation_at5": 7,
+   "field_at1": 6,
+   "field_at5": 9,
+   "members": 691,
+   "repo_py_bytes": 494189,
+   "evidence_bytes_median": 14962,
+   "top5": [
+    [
+     "dwave/cloud/client.py",
+     "dwave/cloud/qpu.py",
+     "dwave/cloud/sw.py",
+     "dwave/cloud/hybrid.py",
+     "dwave/cloud/client.py"
+    ],
+    [
+     "dwave/cloud/client.py",
+     "dwave/cloud/qpu.py",
+     "dwave/cloud/sw.py",
+     "dwave/cloud/hybrid.py",
+     "dwave/cloud/client.py"
+    ],
+    [
+     "dwave/cloud/client.py",
+     "dwave/cloud/solver.py",
+     "tests/test_mock_submission.py",
+     "tests/test_mock_submission.py",
+     "dwave/cloud/solver.py"
+    ],
+    [
+     "dwave/cloud/client.py",
+     "dwave/cloud/qpu.py",
+     "dwave/cloud/sw.py",
+     "dwave/cloud/hybrid.py",
+     "dwave/cloud/client.py"
+    ],
+    [
+     "dwave/cloud/client.py",
+     "dwave/cloud/hybrid.py",
+     "dwave/cloud/qpu.py",
+     "dwave/cloud/sw.py",
+     "dwave/cloud/client.py"
+    ],
+    [
+     "dwave/cloud/client.py",
+     "dwave/cloud/client.py",
+     "dwave/cloud/client.py",
+     "dwave/cloud/client.py",
+     "dwave/cloud/concurrency.py"
+    ],
+    [
+     "dwave/cloud/client.py",
+     "dwave/cloud/qpu.py",
+     "dwave/cloud/sw.py",
+     "dwave/cloud/hybrid.py",
+     "dwave/cloud/client.py"
+    ],
+    [
+     "tests/test_upload.py",
+     "dwave/cloud/upload.py",
+     "tests/test_upload.py",
+     "tests/test_mock_submission.py",
+     "dwave/cloud/client.py"
+    ],
+    [
+     "dwave/cloud/client.py",
+     "dwave/cloud/concurrency.py",
+     "dwave/cloud/client.py",
+     "dwave/cloud/client.py",
+     "dwave/cloud/client.py"
+    ],
+    [
+     "dwave/cloud/client.py",
+     "dwave/cloud/concurrency.py",
+     "dwave/cloud/concurrency.py",
+     "tests/test_concurrency.py",
+     "tests/test_concurrency.py"
+    ]
+   ]
+  },
+  {
+   "repo": "ethereum/web3.py",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 4,
+   "rsos_at5": 6,
+   "ablation_at1": 4,
+   "ablation_at5": 10,
+   "field_at1": 3,
+   "field_at5": 9,
+   "members": 3793,
+   "repo_py_bytes": 2547844,
+   "evidence_bytes_median": 3480,
+   "top5": [
+    [
+     "ens/base_ens.py",
+     "web3/contract/base_contract.py",
+     "ens/ens.py",
+     "ens/async_ens.py",
+     "web3/exceptions.py"
+    ],
+    [
+     "web3/geth.py",
+     "web3/eth/async_eth.py",
+     "web3/_utils/module_testing/eth_module.py",
+     "web3/_utils/module_testing/eth_module.py",
+     "web3/_utils/module_testing/eth_module.py"
+    ],
+    [
+     "web3/providers/rpc.py",
+     "web3/providers/async_rpc.py",
+     "web3/providers/websocket.py",
+     "web3/providers/eth_tester/main.py",
+     "web3/providers/eth_tester/main.py"
+    ],
+    [
+     "tests/core/middleware/test_transaction_signing.py",
+     "web3/providers/eth_tester/middleware.py",
+     "web3/providers/eth_tester/middleware.py",
+     "web3/providers/eth_tester/main.py",
+     "web3/providers/eth_tester/main.py"
+    ],
+    [
+     "web3/middleware/formatting.py",
+     "web3/middleware/formatting.py",
+     "web3/middleware/filter.py",
+     "web3/middleware/filter.py",
+     "web3/providers/eth_tester/middleware.py"
+    ],
+    [
+     "web3/providers/async_rpc.py",
+     "web3/providers/rpc.py",
+     "web3/providers/async_rpc.py",
+     "web3/providers/eth_tester/middleware.py",
+     "web3/providers/eth_tester/middleware.py"
+    ],
+    [
+     "ethpm/package.py",
+     "ethpm/tools/builder.py",
+     "ethpm/tools/builder.py",
+     "ethpm/dependencies.py",
+     "ethpm/backends/ipfs.py"
+    ],
+    [
+     "tests/integration/go_ethereum/test_goethereum_ipc.py",
+     "tests/integration/go_ethereum/utils.py",
+     "web3/tools/benchmark/utils.py",
+     "tests/integration/generate_fixtures/common.py",
+     "tests/integration/generate_fixtures/go_ethereum.py"
+    ],
+    [
+     "web3/main.py",
+     "web3/_utils/request.py",
+     "web3/providers/async_base.py",
+     "tests/core/providers/test_async_http_provider.py",
+     "web3/providers/base.py"
+    ],
+    [
+     "web3/providers/auto.py",
+     "tests/core/providers/test_base_provider.py",
+     "tests/core/providers/test_base_provider.py",
+     "web3/providers/base.py",
+     "web3/providers/async_base.py"
+    ]
+   ]
+  },
+  {
+   "repo": "fitbenchmarking/fitbenchmarking",
+   "questions": 10,
+   "locatable": 9,
+   "rsos_at1": 3,
+   "rsos_at5": 5,
+   "ablation_at1": 4,
+   "ablation_at5": 6,
+   "field_at1": 2,
+   "field_at5": 9,
+   "members": 1125,
+   "repo_py_bytes": 781617,
+   "evidence_bytes_median": 4215,
+   "top5": [
+    [
+     "fitbenchmarking/core/tests/test_fitting_benchmarking_benchmark.py",
+     "fitbenchmarking/core/tests/test_fitting_benchmarking_jacobians.py",
+     "fitbenchmarking/core/tests/test_fitting_benchmarking_hessians.py",
+     "fitbenchmarking/core/tests/test_fitting_benchmarking_minimizers.py",
+     "fitbenchmarking/core/tests/test_fitting_benchmarking_hessians.py"
+    ],
+    [
+     "fitbenchmarking/controllers/base_controller.py",
+     "fitbenchmarking/core/fitting_benchmarking.py",
+     "docs/source/_ext/algorithmcheckdocs.py",
+     "fitbenchmarking/core/fitting_benchmarking.py",
+     "fitbenchmarking/controllers/base_controller.py"
+    ],
+    [
+     "fitbenchmarking/results_processing/tables.py",
+     "fitbenchmarking/results_processing/base_table.py",
+     "fitbenchmarking/results_processing/base_table.py",
+     "fitbenchmarking/results_processing/tests/test_tables.py",
+     "fitbenchmarking/results_processing/base_table.py"
+    ],
+    [
+     "fitbenchmarking/controllers/base_controller.py",
+     "fitbenchmarking/core/fitting_benchmarking.py",
+     "fitbenchmarking/controllers/gofit_controller.py",
+     "fitbenchmarking/utils/exceptions.py",
+     "fitbenchmarking/controllers/scipy_go_controller.py"
+    ],
+    [
+     "fitbenchmarking/results_processing/performance_profiler.py",
+     "fitbenchmarking/utils/timer.py",
+     "fitbenchmarking/results_processing/tests/test_performance_profiler.py",
+     "fitbenchmarking/utils/fitbm_result.py",
+     "fitbenchmarking/utils/fitbm_result.py"
+    ],
+    [
+     "fitbenchmarking/core/results_output.py",
+     "fitbenchmarking/controllers/matlab_stats_controller.py",
+     "fitbenchmarking/controllers/matlab_opt_controller.py",
+     "fitbenchmarking/controllers/levmar_controller.py",
+     "fitbenchmarking/controllers/matlab_controller.py"
+    ],
+    [
+     "fitbenchmarking/controllers/horace_controller.py",
+     "fitbenchmarking/core/tests/test_fitting_benchmarking_minimizers.py",
+     "fitbenchmarking/controllers/tests/test_controllers.py",
+     "fitbenchmarking/core/tests/test_fitting_benchmarking_hessians.py",
+     "fitbenchmarking/core/tests/test_fitting_benchmarking_jacobians.py"
+    ],
+    [
+     "fitbenchmarking/controllers/base_controller.py",
+     "fitbenchmarking/jacobian/scipy_jacobian.py",
+     "fitbenchmarking/hessian/scipy_hessian.py",
+     "fitbenchmarking/controllers/scipy_ls_controller.py",
+     "docs/source/_ext/algorithmcheckdocs.py"
+    ],
+    [
+     "fitbenchmarking/controllers/base_controller.py",
+     "fitbenchmarking/core/fitting_benchmarking.py",
+     "fitbenchmarking/core/tests/test_fitting_benchmarking_software.py",
+     "fitbenchmarking/core/tests/test_fitting_benchmarking_software.py",
+     "fitbenchmarking/utils/exceptions.py"
+    ],
+    [
+     "fitbenchmarking/utils/create_dirs.py",
+     "fitbenchmarking/utils/options.py",
+     "fitbenchmarking/results_processing/tests/test_problem_summary_page.py",
+     "fitbenchmarking/results_processing/tests/test_problem_summary_page.py",
+     "fitbenchmarking/core/tests/test_results_output.py"
+    ]
+   ]
+  },
+  {
+   "repo": "frictionlessdata/frictionless-py",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 5,
+   "rsos_at5": 8,
+   "ablation_at1": 5,
+   "ablation_at5": 8,
+   "field_at1": 5,
+   "field_at5": 8,
+   "members": 2821,
+   "repo_py_bytes": 1309324,
+   "evidence_bytes_median": 3795,
+   "top5": [
+    [
+     "frictionless/detector/detector.py",
+     "frictionless/detector/detector.py",
+     "frictionless/detector/detector.py",
+     "frictionless/detector/detector.py",
+     "frictionless/detector/detector.py"
+    ],
+    [
+     "frictionless/system.py",
+     "frictionless/system.py",
+     "frictionless/system.py",
+     "frictionless/resource/resource.py",
+     "frictionless/system.py"
+    ],
+    [
+     "frictionless/plugins/remote/control.py",
+     "frictionless/system.py",
+     "frictionless/plugins/remote/control.py",
+     "frictionless/plugins/remote/control.py",
+     "tests/test_system.py"
+    ],
+    [
+     "frictionless/package/validate.py",
+     "frictionless/report/report.py",
+     "frictionless/report/report.py",
+     "frictionless/schema/validate.py",
+     "frictionless/report/report.py"
+    ],
+    [
+     "frictionless/file.py",
+     "frictionless/resource/resource.py",
+     "frictionless/resource/validate.py",
+     "frictionless/resource/resource.py",
+     "frictionless/loader.py"
+    ],
+    [
+     "frictionless/resource/validate.py",
+     "frictionless/report/report.py",
+     "frictionless/report/report.py",
+     "frictionless/resource/resource.py",
+     "frictionless/package/package.py"
+    ],
+    [
+     "frictionless/resource/resource.py",
+     "frictionless/schema/schema.py",
+     "frictionless/plugins/pandas/parser.py",
+     "frictionless/schema/schema.py",
+     "frictionless/plugins/pandas/parser.py"
+    ],
+    [
+     "frictionless/field.py",
+     "frictionless/field.py",
+     "frictionless/plugins/sql/storage.py",
+     "frictionless/plugins/ckan/storage.py",
+     "frictionless/plugins/bigquery/storage.py"
+    ],
+    [
+     "frictionless/plugin.py",
+     "frictionless/plugins/server/plugin.py",
+     "frictionless/system.py",
+     "frictionless/plugin.py",
+     "frictionless/plugins/server/server.py"
+    ],
+    [
+     "frictionless/resource/resource.py",
+     "frictionless/resource/resource.py",
+     "tests/resource/validate/test_format.py",
+     "tests/actions/validate/test_resource.py",
+     "frictionless/types/date.py"
+    ]
+   ]
+  },
+  {
+   "repo": "geopandas/geopandas",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 4,
+   "rsos_at5": 8,
+   "ablation_at1": 5,
+   "ablation_at5": 9,
+   "field_at1": 8,
+   "field_at5": 9,
+   "members": 2025,
+   "repo_py_bytes": 1621697,
+   "evidence_bytes_median": 10779,
+   "top5": [
+    [
+     "geopandas/array.py",
+     "geopandas/base.py",
+     "geopandas/sindex.py",
+     "geopandas/sindex.py",
+     "geopandas/tests/test_array.py"
+    ],
+    [
+     "geopandas/array.py",
+     "geopandas/base.py",
+     "geopandas/tests/test_plotting.py",
+     "geopandas/sindex.py",
+     "geopandas/array.py"
+    ],
+    [
+     "geopandas/geoseries.py",
+     "geopandas/tests/test_explore.py",
+     "geopandas/tests/test_explore.py",
+     "geopandas/explore.py",
+     "geopandas/explore.py"
+    ],
+    [
+     "geopandas/geodataframe.py",
+     "geopandas/geoseries.py",
+     "geopandas/explore.py",
+     "geopandas/explore.py",
+     "geopandas/plotting.py"
+    ],
+    [
+     "geopandas/geodataframe.py",
+     "geopandas/geoseries.py",
+     "geopandas/geodataframe.py",
+     "geopandas/geodataframe.py",
+     "geopandas/geodataframe.py"
+    ],
+    [
+     "geopandas/tools/geocoding.py",
+     "geopandas/tools/geocoding.py",
+     "geopandas/tools/geocoding.py",
+     "geopandas/tools/geocoding.py",
+     "geopandas/tools/geocoding.py"
+    ],
+    [
+     "versioneer.py",
+     "versioneer.py",
+     "geopandas/_version.py",
+     "geopandas/tests/test_plotting.py",
+     "geopandas/geoseries.py"
+    ],
+    [
+     "geopandas/geoseries.py",
+     "geopandas/explore.py",
+     "geopandas/explore.py",
+     "geopandas/tests/test_explore.py",
+     "geopandas/tests/test_explore.py"
+    ],
+    [
+     "geopandas/array.py",
+     "geopandas/base.py",
+     "geopandas/explore.py",
+     "geopandas/explore.py",
+     "geopandas/tests/test_plotting.py"
+    ],
+    [
+     "geopandas/tests/test_op_output_types.py",
+     "geopandas/io/tests/test_file.py",
+     "geopandas/io/tests/test_file_geom_types_drivers.py",
+     "geopandas/geoseries.py",
+     "geopandas/io/file.py"
+    ]
+   ]
+  },
+  {
+   "repo": "getsentry/responses",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 2,
+   "rsos_at5": 7,
+   "ablation_at1": 9,
+   "ablation_at5": 10,
+   "field_at1": 10,
+   "field_at5": 10,
+   "members": 291,
+   "repo_py_bytes": 110000,
+   "evidence_bytes_median": 6021,
+   "top5": [
+    [
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py"
+    ],
+    [
+     "responses/matchers.py",
+     "setup.py",
+     "responses/matchers.py",
+     "responses/matchers.py",
+     "responses/matchers.py"
+    ],
+    [
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py"
+    ],
+    [
+     "responses/matchers.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py"
+    ],
+    [
+     "responses/test_responses.py",
+     "responses/matchers.py",
+     "responses/matchers.py",
+     "responses/matchers.py",
+     "responses/matchers.py"
+    ],
+    [
+     "responses/matchers.py",
+     "responses/__init__.py",
+     "responses/matchers.py",
+     "responses/matchers.py",
+     "responses/test_responses.py"
+    ],
+    [
+     "responses/test_responses.py",
+     "responses/matchers.py",
+     "setup.py",
+     "responses/matchers.py",
+     "responses/test_responses.py"
+    ],
+    [
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py"
+    ],
+    [
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py",
+     "responses/test_responses.py"
+    ],
+    [
+     "responses/test_responses.py",
+     "responses/__init__.py",
+     "responses/__init__.py",
+     "responses/test_responses.py",
+     "setup.py"
+    ]
+   ]
+  },
+  {
+   "repo": "hgrecco/pint",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 6,
+   "rsos_at5": 9,
+   "ablation_at1": 7,
+   "ablation_at5": 10,
+   "field_at1": 4,
+   "field_at5": 10,
+   "members": 1557,
+   "repo_py_bytes": 753636,
+   "evidence_bytes_median": 5031,
+   "top5": [
+    [
+     "pint/registry.py",
+     "pint/registry.py",
+     "pint/context.py",
+     "pint/context.py",
+     "pint/quantity.py"
+    ],
+    [
+     "pint/registry.py",
+     "pint/unit.py",
+     "pint/registry.py",
+     "pint/util.py",
+     "pint/registry.py"
+    ],
+    [
+     "pint/registry.py",
+     "pint/context.py",
+     "pint/registry.py",
+     "pint/registry.py",
+     "pint/testsuite/test_unit.py"
+    ],
+    [
+     "pint/systems.py",
+     "pint/systems.py",
+     "pint/systems.py",
+     "pint/systems.py",
+     "pint/systems.py"
+    ],
+    [
+     "pint/testsuite/test_non_int.py",
+     "pint/registry.py",
+     "pint/util.py",
+     "pint/util.py",
+     "pint/definitions.py"
+    ],
+    [
+     "pint/registry.py",
+     "pint/formatting.py",
+     "pint/formatting.py",
+     "pint/formatting.py",
+     "pint/measurement.py"
+    ],
+    [
+     "pint/quantity.py",
+     "pint/testsuite/test_dask.py",
+     "pint/quantity.py",
+     "pint/quantity.py",
+     "pint/quantity.py"
+    ],
+    [
+     "pint/registry.py",
+     "pint/quantity.py",
+     "pint/unit.py",
+     "pint/registry.py",
+     "pint/util.py"
+    ],
+    [
+     "pint/errors.py",
+     "pint/registry.py",
+     "pint/numpy_func.py",
+     "pint/testsuite/test_errors.py",
+     "pint/testsuite/test_numpy_func.py"
+    ],
+    [
+     "pint/registry.py",
+     "pint/registry.py",
+     "pint/registry.py",
+     "pint/util.py",
+     "pint/registry.py"
+    ]
+   ]
+  },
+  {
+   "repo": "hylang/hy",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 8,
+   "rsos_at5": 10,
+   "ablation_at1": 6,
+   "ablation_at5": 10,
+   "field_at1": 7,
+   "field_at5": 9,
+   "members": 665,
+   "repo_py_bytes": 334694,
+   "evidence_bytes_median": 5246,
+   "top5": [
+    [
+     "hy/models.py",
+     "hy/models.py",
+     "hy/compiler.py",
+     "hy/compiler.py",
+     "hy/core/result_macros.py"
+    ],
+    [
+     "tests/compilers/test_ast.py",
+     "setup.py",
+     "fastentrypoints.py",
+     "hy/scoping.py",
+     "docs/conf.py"
+    ],
+    [
+     "hy/errors.py",
+     "hy/errors.py",
+     "hy/errors.py",
+     "hy/errors.py",
+     "hy/repl.py"
+    ],
+    [
+     "hy/errors.py",
+     "conftest.py",
+     "setup.py",
+     "tests/resources/__init__.py",
+     "tests/compilers/test_ast.py"
+    ],
+    [
+     "hy/core/result_macros.py",
+     "hy/errors.py",
+     "hy/macros.py",
+     "hy/compiler.py",
+     "hy/macros.py"
+    ],
+    [
+     "hy/models.py",
+     "hy/reader/hy_reader.py",
+     "hy/models.py",
+     "hy/models.py",
+     "hy/models.py"
+    ],
+    [
+     "hy/compiler.py",
+     "hy/compiler.py",
+     "hy/core/result_macros.py",
+     "hy/core/result_macros.py",
+     "hy/macros.py"
+    ],
+    [
+     "hy/macros.py",
+     "hy/model_patterns.py",
+     "hy/core/result_macros.py",
+     "hy/core/result_macros.py",
+     "hy/model_patterns.py"
+    ],
+    [
+     "hy/models.py",
+     "hy/models.py",
+     "hy/models.py",
+     "hy/models.py",
+     "tests/test_models.py"
+    ],
+    [
+     "setup.py",
+     "hy/macros.py",
+     "hy/macros.py",
+     "hy/reader/__init__.py",
+     "tests/test_bin.py"
+    ]
+   ]
+  },
+  {
+   "repo": "microsoft/pybryt",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 5,
+   "rsos_at5": 10,
+   "ablation_at1": 8,
+   "ablation_at5": 10,
+   "field_at1": 9,
+   "field_at5": 10,
+   "members": 296,
+   "repo_py_bytes": 224932,
+   "evidence_bytes_median": 5506,
+   "top5": [
+    [
+     "pybryt/annotations/complexity/complexities.py",
+     "pybryt/annotations/complexity/annotation.py",
+     "pybryt/annotations/complexity/annotation.py",
+     "tests/annotations/test_complexity.py",
+     "pybryt/execution/complexity.py"
+    ],
+    [
+     "pybryt/annotations/annotation.py",
+     "pybryt/annotations/annotation.py",
+     "pybryt/annotations/annotation.py",
+     "pybryt/annotations/annotation.py",
+     "pybryt/student.py"
+    ],
+    [
+     "pybryt/annotations/complexity/annotation.py",
+     "pybryt/student.py",
+     "pybryt/annotations/complexity/annotation.py",
+     "pybryt/annotations/value.py",
+     "pybryt/annotations/relation.py"
+    ],
+    [
+     "pybryt/annotations/complexity/complexities.py",
+     "pybryt/annotations/complexity/annotation.py",
+     "pybryt/annotations/complexity/annotation.py",
+     "pybryt/annotations/complexity/annotation.py",
+     "tests/annotations/test_complexity.py"
+    ],
+    [
+     "pybryt/cli.py",
+     "pybryt/execution/tracing.py",
+     "pybryt/execution/tracing.py",
+     "pybryt/student.py",
+     "pybryt/student.py"
+    ],
+    [
+     "pybryt/annotations/complexity/annotation.py",
+     "pybryt/annotations/value.py",
+     "pybryt/annotations/value.py",
+     "pybryt/annotations/value.py",
+     "pybryt/annotations/type_.py"
+    ],
+    [
+     "pybryt/annotations/complexity/complexities.py",
+     "pybryt/annotations/complexity/annotation.py",
+     "tests/annotations/test_complexity.py",
+     "pybryt/annotations/complexity/annotation.py",
+     "pybryt/annotations/complexity/complexities.py"
+    ],
+    [
+     "pybryt/annotations/complexity/annotation.py",
+     "pybryt/student.py",
+     "pybryt/cli.py",
+     "tests/test_student.py",
+     "pybryt/annotations/type_.py"
+    ],
+    [
+     "pybryt/student.py",
+     "pybryt/cli.py",
+     "pybryt/student.py",
+     "pybryt/student.py",
+     "pybryt/student.py"
+    ],
+    [
+     "pybryt/annotations/complexity/annotation.py",
+     "pybryt/annotations/value.py",
+     "pybryt/annotations/annotation.py",
+     "pybryt/annotations/type_.py",
+     "pybryt/annotations/complexity/annotation.py"
+    ]
+   ]
+  },
+  {
+   "repo": "mkdocs/mkdocs",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 7,
+   "rsos_at5": 10,
+   "ablation_at1": 4,
+   "ablation_at5": 8,
+   "field_at1": 4,
+   "field_at5": 10,
+   "members": 165,
+   "repo_py_bytes": 87168,
+   "evidence_bytes_median": 4184,
+   "top5": [
+    [
+     "mkdocs/build.py",
+     "mkdocs/tests/integration.py",
+     "mkdocs/build.py",
+     "mkdocs/build.py",
+     "mkdocs/build.py"
+    ],
+    [
+     "setup.py",
+     "mkdocs/main.py",
+     "mkdocs/tests/integration.py",
+     "mkdocs/build.py",
+     "mkdocs/exceptions.py"
+    ],
+    [
+     "setup.py",
+     "mkdocs/build.py",
+     "mkdocs/build.py",
+     "setup.py",
+     "mkdocs/nav.py"
+    ],
+    [
+     "mkdocs/build.py",
+     "mkdocs/tests/base.py",
+     "mkdocs/utils.py",
+     "mkdocs/utils.py",
+     "mkdocs/tests/build_tests.py"
+    ],
+    [
+     "mkdocs/nav.py",
+     "mkdocs/nav.py",
+     "mkdocs/nav.py",
+     "mkdocs/relative_path_ext.py",
+     "mkdocs/nav.py"
+    ],
+    [
+     "mkdocs/build.py",
+     "mkdocs/config.py",
+     "mkdocs/config.py",
+     "mkdocs/tests/integration.py",
+     "mkdocs/exceptions.py"
+    ],
+    [
+     "setup.py",
+     "setup.py",
+     "setup.py",
+     "mkdocs/build.py",
+     "mkdocs/nav.py"
+    ],
+    [
+     "mkdocs/nav.py",
+     "mkdocs/tests/integration.py",
+     "mkdocs/build.py",
+     "mkdocs/nav.py",
+     "mkdocs/build.py"
+    ],
+    [
+     "mkdocs/build.py",
+     "mkdocs/toc.py",
+     "mkdocs/tests/toc_tests.py",
+     "mkdocs/tests/build_tests.py",
+     "mkdocs/tests/build_tests.py"
+    ],
+    [
+     "setup.py",
+     "setup.py",
+     "mkdocs/relative_path_ext.py",
+     "mkdocs/relative_path_ext.py",
+     "mkdocs/nav.py"
+    ]
+   ]
+  },
+  {
+   "repo": "mwaskom/seaborn",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 5,
+   "rsos_at5": 7,
+   "ablation_at1": 4,
+   "ablation_at5": 7,
+   "field_at1": 6,
+   "field_at5": 9,
+   "members": 2875,
+   "repo_py_bytes": 1842536,
+   "evidence_bytes_median": 7644,
+   "top5": [
+    [
+     "seaborn/_marks/base.py",
+     "seaborn/_core/groupby.py",
+     "seaborn/_core/plot.py",
+     "seaborn/_stats/density.py",
+     "seaborn/_core/groupby.py"
+    ],
+    [
+     "seaborn/_stats/base.py",
+     "seaborn/_stats/base.py",
+     "seaborn/_core/plot.py",
+     "tests/_core/test_plot.py",
+     "seaborn/_statistics.py"
+    ],
+    [
+     "seaborn/_core/plot.py",
+     "seaborn/_core/plot.py",
+     "seaborn/_stats/base.py",
+     "seaborn/_stats/aggregation.py",
+     "seaborn/_core/moves.py"
+    ],
+    [
+     "seaborn/algorithms.py",
+     "seaborn/_stats/base.py",
+     "seaborn/_statistics.py",
+     "seaborn/_core/plot.py",
+     "seaborn/_stats/aggregation.py"
+    ],
+    [
+     "seaborn/algorithms.py",
+     "seaborn/regression.py",
+     "seaborn/regression.py",
+     "seaborn/regression.py",
+     "seaborn/regression.py"
+    ],
+    [
+     "seaborn/_core/properties.py",
+     "seaborn/external/version.py",
+     "seaborn/_core/scales.py",
+     "seaborn/_statistics.py",
+     "tests/_core/test_scales.py"
+    ],
+    [
+     "seaborn/rcmod.py",
+     "seaborn/_core/properties.py",
+     "seaborn/_core/properties.py",
+     "seaborn/_core/properties.py",
+     "seaborn/_core/properties.py"
+    ],
+    [
+     "tests/test_distributions.py",
+     "seaborn/_base.py",
+     "seaborn/_base.py",
+     "tests/test_categorical.py",
+     "tests/test_categorical.py"
+    ],
+    [
+     "seaborn/_statistics.py",
+     "seaborn/_stats/density.py",
+     "seaborn/external/kde.py",
+     "seaborn/_stats/density.py",
+     "seaborn/distributions.py"
+    ],
+    [
+     "seaborn/relational.py",
+     "seaborn/_core/plot.py",
+     "seaborn/_core/plot.py",
+     "seaborn/external/docscrape.py",
+     "seaborn/_core/plot.py"
+    ]
+   ]
+  },
+  {
+   "repo": "numba/numba",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 5,
+   "rsos_at5": 7,
+   "ablation_at1": 6,
+   "ablation_at5": 7,
+   "field_at1": 7,
+   "field_at5": 8,
+   "members": 22465,
+   "repo_py_bytes": 7905331,
+   "evidence_bytes_median": 2971,
+   "top5": [
+    [
+     "numba/np/ufunc/ufuncbuilder.py",
+     "numba/np/ufunc/parallel.py",
+     "numba/np/ufunc/ufuncbuilder.py",
+     "numba/core/callwrapper.py",
+     "versioneer.py"
+    ],
+    [
+     "numba/core/compiler_machinery.py",
+     "numba/core/compiler_machinery.py",
+     "numba/tests/test_pipeline.py",
+     "numba/core/compiler.py",
+     "docs/source/developer/compiler_pass_example.py"
+    ],
+    [
+     "numba/core/types/containers.py",
+     "numba/core/typeinfer.py",
+     "numba/core/types/containers.py",
+     "numba/core/types/containers.py",
+     "numba/core/types/containers.py"
+    ],
+    [
+     "numba/core/typeinfer.py",
+     "numba/testing/main.py",
+     "docs/dagmap/render.py",
+     "numba/np/arrayobj.py",
+     "numba/core/ir.py"
+    ],
+    [
+     "numba/misc/inspection.py",
+     "numba/misc/inspection.py",
+     "numba/core/codegen.py",
+     "numba/misc/inspection.py",
+     "numba/core/annotations/type_annotations.py"
+    ],
+    [
+     "numba/core/dispatcher.py",
+     "numba/core/types/functions.py",
+     "numba/core/types/functions.py",
+     "numba/cuda/dispatcher.py",
+     "numba/roc/hsadrv/driver.py"
+    ],
+    [
+     "numba/core/annotations/type_annotations.py",
+     "numba/core/annotations/type_annotations.py",
+     "numba/core/annotations/type_annotations.py",
+     "numba/core/annotations/type_annotations.py",
+     "numba/tests/annotation_usecases.py"
+    ],
+    [
+     "numba/core/compiler_machinery.py",
+     "numba/core/untyped_passes.py",
+     "numba/core/compiler.py",
+     "numba/tests/test_parfors_passes.py",
+     "numba/core/typed_passes.py"
+    ],
+    [
+     "numba/np/ufunc/parallel.py",
+     "numba/np/ufunc/parallel.py",
+     "numba/tests/support.py",
+     "numba/np/ufunc/parallel.py",
+     "numba/tests/test_num_threads.py"
+    ],
+    [
+     "numba/pycc/cc.py",
+     "numba/cuda/target.py",
+     "numba/core/cpu.py",
+     "numba/roc/codegen.py",
+     "numba/cuda/codegen.py"
+    ]
+   ]
+  },
+  {
+   "repo": "omni-us/jsonargparse",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 5,
+   "rsos_at5": 8,
+   "ablation_at1": 4,
+   "ablation_at5": 7,
+   "field_at1": 5,
+   "field_at5": 9,
+   "members": 1911,
+   "repo_py_bytes": 770666,
+   "evidence_bytes_median": 4953,
+   "top5": [
+    [
+     "jsonargparse/_typehints.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_deprecated.py",
+     "jsonargparse/_typehints.py",
+     "jsonargparse/_deprecated.py"
+    ],
+    [
+     "jsonargparse/_signatures.py",
+     "jsonargparse_tests/test_dataclass_like.py",
+     "jsonargparse_tests/test_dataclass_like.py",
+     "jsonargparse_tests/test_dataclass_like.py",
+     "jsonargparse_tests/test_dataclass_like.py"
+    ],
+    [
+     "jsonargparse/_optionals.py",
+     "jsonargparse/_common.py",
+     "jsonargparse_tests/test_dataclass_like.py",
+     "jsonargparse_tests/test_dataclass_like.py",
+     "jsonargparse/_parameter_resolvers.py"
+    ],
+    [
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py"
+    ],
+    [
+     "jsonargparse/_typehints.py",
+     "jsonargparse/_typehints.py",
+     "jsonargparse/_deprecated.py",
+     "jsonargparse/_deprecated.py",
+     "jsonargparse/_deprecated.py"
+    ],
+    [
+     "jsonargparse_tests/test_formatters.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_actions.py",
+     "jsonargparse/_core.py"
+    ],
+    [
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_loaders_dumpers.py",
+     "jsonargparse/_loaders_dumpers.py"
+    ],
+    [
+     "jsonargparse/typing.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py",
+     "jsonargparse_tests/test_typing.py",
+     "jsonargparse/typing.py"
+    ],
+    [
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py",
+     "jsonargparse_tests/test_subcommands.py"
+    ],
+    [
+     "jsonargparse/_actions.py",
+     "jsonargparse/_actions.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py",
+     "jsonargparse/_core.py"
+    ]
+   ]
+  },
+  {
+   "repo": "pydata/xarray",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 9,
+   "rsos_at5": 9,
+   "ablation_at1": 5,
+   "ablation_at5": 8,
+   "field_at1": 5,
+   "field_at5": 10,
+   "members": 4074,
+   "repo_py_bytes": 2551967,
+   "evidence_bytes_median": 8210,
+   "top5": [
+    [
+     "xarray/core/dataset.py",
+     "xarray/core/variable.py",
+     "xarray/core/variable.py",
+     "xarray/core/variable.py",
+     "xarray/tests/test_dataset.py"
+    ],
+    [
+     "xarray/backends/rasterio_.py",
+     "xarray/tests/test_backends.py",
+     "xarray/backends/rasterio_.py",
+     "xarray/backends/rasterio_.py",
+     "xarray/tests/test_backends.py"
+    ],
+    [
+     "xarray/backends/rasterio_.py",
+     "xarray/tests/test_backends.py",
+     "xarray/backends/rasterio_.py",
+     "xarray/tests/test_backends.py",
+     "xarray/backends/rasterio_.py"
+    ],
+    [
+     "xarray/core/dataset.py",
+     "xarray/tests/test_dataset.py",
+     "xarray/core/variable.py",
+     "xarray/core/dataset.py",
+     "xarray/core/variable.py"
+    ],
+    [
+     "xarray/backends/rasterio_.py",
+     "xarray/tests/test_backends.py",
+     "xarray/backends/rasterio_.py",
+     "xarray/backends/rasterio_.py",
+     "xarray/tests/test_backends.py"
+    ],
+    [
+     "xarray/core/dataarray.py",
+     "xarray/core/dataset.py",
+     "xarray/core/dataarray.py",
+     "xarray/core/coordinates.py",
+     "xarray/core/variable.py"
+    ],
+    [
+     "xarray/backends/api.py",
+     "xarray/tests/test_backends.py",
+     "xarray/tests/test_backends.py",
+     "xarray/tests/test_backends.py",
+     "xarray/core/dataset.py"
+    ],
+    [
+     "xarray/core/variable.py",
+     "xarray/core/computation.py",
+     "xarray/core/computation.py",
+     "xarray/core/dataset.py",
+     "xarray/core/duck_array_ops.py"
+    ],
+    [
+     "xarray/core/variable.py",
+     "xarray/core/dataarray.py",
+     "xarray/core/dataset.py",
+     "xarray/core/variable.py",
+     "xarray/core/dataarray.py"
+    ],
+    [
+     "xarray/backends/api.py",
+     "xarray/backends/file_manager.py",
+     "xarray/tests/test_backends_file_manager.py",
+     "xarray/backends/file_manager.py",
+     "xarray/backends/file_manager.py"
+    ]
+   ]
+  },
+  {
+   "repo": "python-pillow/Pillow",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 4,
+   "rsos_at5": 8,
+   "ablation_at1": 5,
+   "ablation_at5": 8,
+   "field_at1": 7,
+   "field_at5": 9,
+   "members": 3577,
+   "repo_py_bytes": 1926815,
+   "evidence_bytes_median": 2927,
+   "top5": [
+    [
+     "src/PIL/Image.py",
+     "Tests/test_image_array.py",
+     "src/PIL/Image.py",
+     "Tests/test_image_array.py",
+     "Tests/test_numpy.py"
+    ],
+    [
+     "Tests/test_file_fits.py",
+     "src/PIL/FitsImagePlugin.py",
+     "src/PIL/FitsStubImagePlugin.py",
+     "src/PIL/WebPImagePlugin.py",
+     "src/PIL/EpsImagePlugin.py"
+    ],
+    [
+     "src/PIL/TiffImagePlugin.py",
+     "Tests/helper.py",
+     "Tests/test_image_access.py",
+     "src/PIL/PdfParser.py",
+     "src/PIL/PpmImagePlugin.py"
+    ],
+    [
+     "src/PIL/ImageFont.py",
+     "src/PIL/ImageFont.py",
+     "Tests/test_font_leaks.py",
+     "Tests/test_font_leaks.py",
+     "Tests/test_font_leaks.py"
+    ],
+    [
+     "src/PIL/IcnsImagePlugin.py",
+     "Tests/test_file_fits.py",
+     "src/PIL/EpsImagePlugin.py",
+     "src/PIL/GribStubImagePlugin.py",
+     "src/PIL/BufrStubImagePlugin.py"
+    ],
+    [
+     "src/PIL/FitsStubImagePlugin.py",
+     "Tests/test_file_fits.py",
+     "src/PIL/FitsImagePlugin.py",
+     "src/PIL/MpoImagePlugin.py",
+     "src/PIL/GribStubImagePlugin.py"
+    ],
+    [
+     "Tests/test_file_fits.py",
+     "Tests/test_file_fits.py",
+     "src/PIL/FitsStubImagePlugin.py",
+     "src/PIL/FitsImagePlugin.py",
+     "src/PIL/FitsImagePlugin.py"
+    ],
+    [
+     "Tests/test_file_fits.py",
+     "src/PIL/FitsImagePlugin.py",
+     "src/PIL/FitsStubImagePlugin.py",
+     "src/PIL/FitsStubImagePlugin.py",
+     "src/PIL/FitsImagePlugin.py"
+    ],
+    [
+     "src/PIL/BlpImagePlugin.py",
+     "src/PIL/FtexImagePlugin.py",
+     "src/PIL/TiffImagePlugin.py",
+     "src/PIL/FitsStubImagePlugin.py",
+     "src/PIL/FitsStubImagePlugin.py"
+    ],
+    [
+     "src/PIL/GribStubImagePlugin.py",
+     "src/PIL/BufrStubImagePlugin.py",
+     "src/PIL/Hdf5StubImagePlugin.py",
+     "src/PIL/BufrStubImagePlugin.py",
+     "src/PIL/GribStubImagePlugin.py"
+    ]
+   ]
+  },
+  {
+   "repo": "qiboteam/qibo",
+   "questions": 10,
+   "locatable": 9,
+   "rsos_at1": 4,
+   "rsos_at5": 7,
+   "ablation_at1": 4,
+   "ablation_at5": 6,
+   "field_at1": 4,
+   "field_at5": 7,
+   "members": 1609,
+   "repo_py_bytes": 1044020,
+   "evidence_bytes_median": 7679,
+   "top5": [
+    [
+     "src/qibo/models/variational.py",
+     "src/qibo/models/variational.py",
+     "examples/variational_classifier/qclassifier.py",
+     "src/qibo/models/variational.py",
+     "src/qibo/models/variational.py"
+    ],
+    [
+     "src/qibo/gates/measurements.py",
+     "src/qibo/states.py",
+     "examples/unary/main.py",
+     "src/qibo/backends/numpy.py",
+     "src/qibo/tests/test_measurements_probabilistic.py"
+    ],
+    [
+     "src/qibo/models/circuit.py",
+     "src/qibo/gates/special.py",
+     "src/qibo/backends/npmatrices.py",
+     "src/qibo/backends/numpy.py",
+     "src/qibo/tests/test_models_circuit_fuse.py"
+    ],
+    [
+     "src/qibo/symbols.py",
+     "src/qibo/models/circuit.py",
+     "src/qibo/symbols.py",
+     "src/qibo/tests/test_models_circuit.py",
+     "src/qibo/tests/test_models_circuit.py"
+    ],
+    [
+     "src/qibo/states.py",
+     "src/qibo/states.py",
+     "src/qibo/backends/abstract.py",
+     "examples/reuploading_classifier/qlassifier.py",
+     "src/qibo/hamiltonians/hamiltonians.py"
+    ],
+    [
+     "src/qibo/hamiltonians/adiabatic.py",
+     "examples/vqregressor/vqregressor.py",
+     "examples/bell-variational/functions.py",
+     "examples/benchmarks/vqe.py",
+     "examples/bell-variational/functions.py"
+    ],
+    [
+     "src/qibo/models/circuit.py",
+     "src/qibo/backends/numpy.py",
+     "src/qibo/models/distcircuit.py",
+     "src/qibo/models/distcircuit.py",
+     "src/qibo/tests/test_models_distcircuit.py"
+    ],
+    [
+     "src/qibo/states.py",
+     "src/qibo/tests/test_measurements.py",
+     "src/qibo/states.py",
+     "src/qibo/tests/test_measurements_probabilistic.py",
+     "src/qibo/backends/numpy.py"
+    ],
+    [
+     "src/qibo/hamiltonians/adiabatic.py",
+     "src/qibo/hamiltonians/adiabatic.py",
+     "examples/vqregressor/vqregressor.py",
+     "src/qibo/hamiltonians/adiabatic.py",
+     "src/qibo/hamiltonians/hamiltonians.py"
+    ],
+    [
+     "src/qibo/models/qft.py",
+     "examples/shor/functions.py",
+     "src/qibo/models/distcircuit.py",
+     "examples/shor/functions.py",
+     "examples/variational_classifier/qclassifier.py"
+    ]
+   ]
+  },
+  {
+   "repo": "sanic-org/sanic",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 5,
+   "rsos_at5": 8,
+   "ablation_at1": 8,
+   "ablation_at5": 9,
+   "field_at1": 4,
+   "field_at5": 9,
+   "members": 3863,
+   "repo_py_bytes": 1787450,
+   "evidence_bytes_median": 6957,
+   "top5": [
+    [
+     "tests/test_server_events.py",
+     "sanic/worker/manager.py",
+     "sanic/asgi.py",
+     "tests/fake/server.py",
+     "sanic/mixins/startup.py"
+    ],
+    [
+     "sanic/mixins/startup.py",
+     "sanic/mixins/signals.py",
+     "sanic/mixins/listeners.py",
+     "sanic/server/runners.py",
+     "sanic/app.py"
+    ],
+    [
+     "sanic/worker/manager.py",
+     "sanic/app.py",
+     "sanic/worker/manager.py",
+     "tests/worker/test_manager.py",
+     "sanic/worker/manager.py"
+    ],
+    [
+     "tests/test_timeout_logic.py",
+     "sanic/http/constants.py",
+     "sanic/server/protocols/http_protocol.py",
+     "sanic/server/protocols/http_protocol.py",
+     "sanic/server/runners.py"
+    ],
+    [
+     "sanic/blueprints.py",
+     "sanic/mixins/routes.py",
+     "tests/test_requests.py",
+     "tests/test_requests.py",
+     "tests/test_requests.py"
+    ],
+    [
+     "sanic/request/types.py",
+     "sanic/http/http1.py",
+     "sanic/http/http1.py",
+     "sanic/server/protocols/http_protocol.py",
+     "sanic/request/types.py"
+    ],
+    [
+     "sanic/app.py",
+     "setup.py",
+     "sanic/app.py",
+     "sanic/blueprints.py",
+     "sanic/blueprints.py"
+    ],
+    [
+     "sanic/worker/manager.py",
+     "sanic/worker/restarter.py",
+     "sanic/worker/manager.py",
+     "sanic/worker/process.py",
+     "sanic/worker/multiplexer.py"
+    ],
+    [
+     "sanic/pages/css.py",
+     "sanic/pages/css.py",
+     "sanic/pages/base.py",
+     "sanic/pages/base.py",
+     "sanic/pages/css.py"
+    ],
+    [
+     "sanic/mixins/static.py",
+     "tests/test_url_for_static.py",
+     "tests/conftest.py",
+     "tests/test_blueprints.py",
+     "tests/test_response.py"
+    ]
+   ]
+  },
+  {
+   "repo": "sphinx-doc/sphinx",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 5,
+   "rsos_at5": 6,
+   "ablation_at1": 5,
+   "ablation_at5": 9,
+   "field_at1": 5,
+   "field_at5": 8,
+   "members": 8003,
+   "repo_py_bytes": 4285707,
+   "evidence_bytes_median": 6175,
+   "top5": [
+    [
+     "sphinx/environment/__init__.py",
+     "sphinx/project.py",
+     "sphinx/environment/__init__.py",
+     "sphinx/cmd/quickstart.py",
+     "sphinx/cmd/quickstart.py"
+    ],
+    [
+     "tests/test_builders/test_build_linkcheck.py",
+     "sphinx/builders/linkcheck.py",
+     "tests/test_builders/test_build_linkcheck.py",
+     "tests/test_builders/test_build_linkcheck.py",
+     "tests/test_builders/test_build_linkcheck.py"
+    ],
+    [
+     "sphinx/util/typing.py",
+     "sphinx/environment/collectors/metadata.py",
+     "sphinx/registry.py",
+     "sphinx/versioning.py",
+     "sphinx/ext/githubpages.py"
+    ],
+    [
+     "sphinx/cmd/build.py",
+     "sphinx/builders/__init__.py",
+     "sphinx/cmd/build.py",
+     "sphinx/util/parallel.py",
+     "utils/bump_version.py"
+    ],
+    [
+     "sphinx/domains/changeset.py",
+     "sphinx/domains/python/_object.py",
+     "sphinx/application.py",
+     "sphinx/domains/changeset.py",
+     "sphinx/domains/python/__init__.py"
+    ],
+    [
+     "sphinx/domains/cpp/__init__.py",
+     "sphinx/domains/c/__init__.py",
+     "sphinx/domains/cpp/_ast.py",
+     "sphinx/domains/c/_ast.py",
+     "sphinx/domains/c/_ast.py"
+    ],
+    [
+     "sphinx/builders/linkcheck.py",
+     "sphinx/builders/linkcheck.py",
+     "sphinx/builders/linkcheck.py",
+     "sphinx/builders/linkcheck.py",
+     "tests/test_builders/test_build_linkcheck.py"
+    ],
+    [
+     "tests/test_util/test_util_inspect.py",
+     "tests/roots/test-ext-autodoc/target/methods.py",
+     "sphinx/ext/intersphinx/_resolve.py",
+     "tests/utils.py",
+     "sphinx/ext/extlinks.py"
+    ],
+    [
+     "sphinx/ext/graphviz.py",
+     "sphinx/ext/graphviz.py",
+     "sphinx/ext/graphviz.py",
+     "sphinx/testing/fixtures.py",
+     "sphinx/ext/graphviz.py"
+    ],
+    [
+     "sphinx/builders/__init__.py",
+     "sphinx/application.py",
+     "sphinx/builders/gettext.py",
+     "sphinx/builders/__init__.py",
+     "sphinx/cmd/build.py"
+    ]
+   ]
+  },
+  {
+   "repo": "sqlfluff/sqlfluff",
+   "questions": 10,
+   "locatable": 8,
+   "rsos_at1": 5,
+   "rsos_at5": 6,
+   "ablation_at1": 4,
+   "ablation_at5": 6,
+   "field_at1": 4,
+   "field_at5": 8,
+   "members": 3169,
+   "repo_py_bytes": 3306224,
+   "evidence_bytes_median": 11476,
+   "top5": [
+    [
+     "src/sqlfluff/core/parser/segments/base.py",
+     "src/sqlfluff/core/parser/segments/base.py",
+     "src/sqlfluff/core/parser/segments/base.py",
+     "src/sqlfluff/core/parser/segments/raw.py",
+     "src/sqlfluff/core/parser/grammar/sequence.py"
+    ],
+    [
+     "src/sqlfluff/core/parser/segments/base.py",
+     "src/sqlfluff/core/parser/segments/base.py",
+     "src/sqlfluff/core/parser/matchable.py",
+     "src/sqlfluff/core/linter/linter.py",
+     "src/sqlfluff/core/parser/grammar/base.py"
+    ],
+    [
+     "src/sqlfluff/core/errors.py",
+     "plugins/sqlfluff-templater-dbt/sqlfluff_templater_dbt/templater.py",
+     "src/sqlfluff/cli/commands.py",
+     "src/sqlfluff/core/linter/linter.py",
+     "src/sqlfluff/cli/commands.py"
+    ],
+    [
+     "src/sqlfluff/core/parser/segments/base.py",
+     "src/sqlfluff/core/parser/segments/base.py",
+     "src/sqlfluff/core/parser/grammar/base.py",
+     "src/sqlfluff/core/parser/grammar/base.py",
+     "src/sqlfluff/core/parser/grammar/base.py"
+    ],
+    [
+     "src/sqlfluff/utils/testing/rules.py",
+     "src/sqlfluff/utils/testing/rules.py",
+     "src/sqlfluff/utils/testing/rules.py",
+     "src/sqlfluff/utils/testing/rules.py",
+     "test/test_testing.py"
+    ],
+    [
+     "src/sqlfluff/core/templaters/jinja.py",
+     "src/sqlfluff/core/templaters/placeholder.py",
+     "src/sqlfluff/core/templaters/jinja.py",
+     "plugins/sqlfluff-templater-dbt/sqlfluff_templater_dbt/templater.py",
+     "src/sqlfluff/core/templaters/jinja.py"
+    ],
+    [
+     "src/sqlfluff/core/templaters/jinja.py",
+     "src/sqlfluff/core/templaters/jinja.py",
+     "plugins/sqlfluff-templater-dbt/sqlfluff_templater_dbt/templater.py",
+     "src/sqlfluff/core/templaters/jinja.py",
+     "src/sqlfluff/core/templaters/placeholder.py"
+    ],
+    [
+     "src/sqlfluff/cli/commands.py",
+     "src/sqlfluff/cli/commands.py",
+     "src/sqlfluff/cli/commands.py",
+     "src/sqlfluff/cli/commands.py",
+     "src/sqlfluff/cli/commands.py"
+    ],
+    [
+     "src/sqlfluff/core/parser/segments/base.py",
+     "src/sqlfluff/core/parser/segments/base.py",
+     "src/sqlfluff/core/parser/grammar/base.py",
+     "src/sqlfluff/core/parser/grammar/delimited.py",
+     "src/sqlfluff/core/parser/grammar/base.py"
+    ],
+    [
+     "plugins/sqlfluff-templater-dbt/sqlfluff_templater_dbt/templater.py",
+     "src/sqlfluff/core/templaters/base.py",
+     "src/sqlfluff/core/templaters/python.py",
+     "src/sqlfluff/core/templaters/jinja.py",
+     "src/sqlfluff/core/templaters/placeholder.py"
+    ]
+   ]
+  },
+  {
+   "repo": "stfc/PSyclone",
+   "questions": 10,
+   "locatable": 9,
+   "rsos_at1": 2,
+   "rsos_at5": 4,
+   "ablation_at1": 3,
+   "ablation_at5": 6,
+   "field_at1": 3,
+   "field_at5": 4,
+   "members": 8649,
+   "repo_py_bytes": 11831012,
+   "evidence_bytes_median": 17500,
+   "top5": [
+    [
+     "src/psyclone/psyir/transformations/parallel_loop_trans.py",
+     "src/psyclone/psyir/transformations/parallel_loop_trans.py",
+     "src/psyclone/psyir/transformations/loop_fuse_trans.py",
+     "src/psyclone/psyir/transformations/extract_trans.py",
+     "src/psyclone/psyir/transformations/read_only_verify_trans.py"
+    ],
+    [
+     "examples/gocean/eg4/ocl_transform.py",
+     "examples/nemo/eg4/sir_trans_all.py",
+     "examples/lfric/eg15/matvec_opt.py",
+     "src/psyclone/psyGen.py",
+     "src/psyclone/psyGen.py"
+    ],
+    [
+     "src/psyclone/core/component_indices.py",
+     "src/psyclone/core/single_variable_access_info.py",
+     "src/psyclone/core/single_variable_access_info.py",
+     "src/psyclone/core/single_variable_access_info.py",
+     "src/psyclone/tests/core/single_variable_access_info_test.py"
+    ],
+    [
+     "src/psyclone/psyir/transformations/parallel_loop_trans.py",
+     "src/psyclone/psyir/transformations/parallel_loop_trans.py",
+     "src/psyclone/transformations.py",
+     "src/psyclone/psyir/transformations/loop_fuse_trans.py",
+     "examples/nemo/eg4/sir_trans_loop.py"
+    ],
+    [
+     "src/psyclone/tests/dynamo0p3_test.py",
+     "src/psyclone/psyad/tl2ad.py",
+     "src/psyclone/psyad/tl2ad.py",
+     "src/psyclone/tests/psyad/tl2ad_test.py",
+     "src/psyclone/psyad/domain/lfric/lfric_adjoint_harness.py"
+    ],
+    [
+     "src/psyclone/tests/utilities.py",
+     "src/psyclone/tests/lfric_build.py",
+     "src/psyclone/tests/gocean_build.py",
+     "src/psyclone/tests/utilities.py",
+     "src/psyclone/tests/lfric_build.py"
+    ],
+    [
+     "src/psyclone/psyir/transformations/parallel_loop_trans.py",
+     "src/psyclone/psyir/transformations/omp_taskwait_trans.py",
+     "src/psyclone/psyir/transformations/parallel_loop_trans.py",
+     "src/psyclone/psyir/transformations/omp_taskwait_trans.py",
+     "src/psyclone/psyir/transformations/loop_fuse_trans.py"
+    ],
+    [
+     "src/psyclone/transformations.py",
+     "src/psyclone/psyir/transformations/acc_update_trans.py",
+     "src/psyclone/psyir/transformations/acc_update_trans.py",
+     "src/psyclone/transformations.py",
+     "src/psyclone/psyir/nodes/acc_directives.py"
+    ],
+    [
+     "src/psyclone/transformations.py",
+     "src/psyclone/tests/psyad/transformations/test_adjoint_trans.py",
+     "src/psyclone/domain/lfric/transformations/lfric_extract_trans.py",
+     "tutorial/practicals/LFRic/single_node/1_openmp/solutions/omp_script.py",
+     "src/psyclone/domain/gocean/transformations/gocean_extract_trans.py"
+    ],
+    [
+     "src/psyclone/psyir/symbols/containersymbol.py",
+     "src/psyclone/psyir/symbols/containersymbol.py",
+     "src/psyclone/psyir/symbols/symbol_table.py",
+     "src/psyclone/psyir/symbols/symbol_table.py",
+     "src/psyclone/psyir/nodes/container.py"
+    ]
+   ]
+  },
+  {
+   "repo": "tox-dev/tox",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 4,
+   "rsos_at5": 8,
+   "ablation_at1": 3,
+   "ablation_at5": 8,
+   "field_at1": 5,
+   "field_at5": 9,
+   "members": 945,
+   "repo_py_bytes": 429069,
+   "evidence_bytes_median": 2779,
+   "top5": [
+    [
+     "src/tox/reporter.py",
+     "src/tox/config/__init__.py",
+     "src/tox/config/__init__.py",
+     "tests/unit/config/test_config.py",
+     "src/tox/config/__init__.py"
+    ],
+    [
+     "src/tox/venv.py",
+     "src/tox/config/__init__.py",
+     "src/tox/venv.py",
+     "src/tox/venv.py",
+     "src/tox/config/__init__.py"
+    ],
+    [
+     "src/tox/venv.py",
+     "src/tox/venv.py",
+     "tests/unit/config/test_config.py",
+     "src/tox/venv.py",
+     "src/tox/venv.py"
+    ],
+    [
+     "tests/unit/package/test_package_parallel.py",
+     "src/tox/config/parallel.py",
+     "tests/unit/package/test_package_parallel.py",
+     "src/tox/config/__init__.py",
+     "tests/unit/package/test_package_parallel.py"
+    ],
+    [
+     "src/tox/util/spinner.py",
+     "src/tox/util/spinner.py",
+     "src/tox/util/spinner.py",
+     "src/tox/session/__init__.py",
+     "src/tox/util/path.py"
+    ],
+    [
+     "src/tox/config/__init__.py",
+     "src/tox/exception.py",
+     "src/tox/exception.py",
+     "src/tox/config/__init__.py",
+     "src/tox/config/parallel.py"
+    ],
+    [
+     "src/tox/package/builder/isolated.py",
+     "src/tox/config/__init__.py",
+     "src/tox/config/__init__.py",
+     "tests/unit/package/builder/test_package_builder_isolated.py",
+     "src/tox/package/builder/__init__.py"
+    ],
+    [
+     "src/tox/_quickstart.py",
+     "src/tox/config/parallel.py",
+     "src/tox/config/parallel.py",
+     "tests/unit/config/test_config_parallel.py",
+     "src/tox/config/__init__.py"
+    ],
+    [
+     "src/tox/_quickstart.py",
+     "src/tox/exception.py",
+     "src/tox/exception.py",
+     "src/tox/_quickstart.py",
+     "src/tox/_quickstart.py"
+    ],
+    [
+     "tests/unit/test_interpreters.py",
+     "tests/unit/test_interpreters.py",
+     "src/tox/interpreters.py",
+     "src/tox/interpreters.py",
+     "src/tox/interpreters.py"
+    ]
+   ]
+  },
+  {
+   "repo": "yt-dlp/yt-dlp",
+   "questions": 10,
+   "locatable": 10,
+   "rsos_at1": 4,
+   "rsos_at5": 5,
+   "ablation_at1": 6,
+   "ablation_at5": 8,
+   "field_at1": 5,
+   "field_at5": 8,
+   "members": 8958,
+   "repo_py_bytes": 9776622,
+   "evidence_bytes_median": 12903,
+   "top5": [
+    [
+     "yt_dlp/extractor/ard.py",
+     "yt_dlp/extractor/rutv.py",
+     "yt_dlp/extractor/cammodels.py",
+     "yt_dlp/extractor/srgssr.py",
+     "yt_dlp/extractor/chzzk.py"
+    ],
+    [
+     "yt_dlp/extractor/gamespot.py",
+     "yt_dlp/extractor/telegraaf.py",
+     "yt_dlp/extractor/iprima.py",
+     "yt_dlp/extractor/rtvslo.py",
+     "yt_dlp/extractor/tv4.py"
+    ],
+    [
+     "yt_dlp/plugins.py",
+     "test/test_plugins.py",
+     "yt_dlp/utils/_legacy.py",
+     "test/test_plugins.py",
+     "yt_dlp/utils/_utils.py"
+    ],
+    [
+     "yt_dlp/extractor/fox.py",
+     "yt_dlp/extractor/wykop.py",
+     "yt_dlp/extractor/pr0gramm.py",
+     "yt_dlp/extractor/radiocanada.py",
+     "yt_dlp/extractor/twitter.py"
+    ],
+    [
+     "yt_dlp/options.py",
+     "yt_dlp/__init__.py",
+     "yt_dlp/YoutubeDL.py",
+     "yt_dlp/__init__.py",
+     "yt_dlp/downloader/external.py"
+    ],
+    [
+     "yt_dlp/extractor/zingmp3.py",
+     "yt_dlp/extractor/spiegel.py",
+     "yt_dlp/extractor/chilloutzone.py",
+     "yt_dlp/extractor/scrippsnetworks.py",
+     "yt_dlp/extractor/nhk.py"
+    ],
+    [
+     "devscripts/make_lazy_extractors.py",
+     "test/test_plugins.py",
+     "devscripts/make_lazy_extractors.py",
+     "devscripts/lazy_load_template.py",
+     "yt_dlp/plugins.py"
+    ],
+    [
+     "yt_dlp/extractor/soundcloud.py",
+     "yt_dlp/extractor/teachable.py",
+     "yt_dlp/extractor/niconico.py",
+     "yt_dlp/extractor/ivi.py",
+     "yt_dlp/extractor/teamcoco.py"
+    ],
+    [
+     "yt_dlp/extractor/fc2.py",
+     "yt_dlp/extractor/youjizz.py",
+     "yt_dlp/extractor/viewlift.py",
+     "yt_dlp/extractor/peekvids.py",
+     "yt_dlp/extractor/nova.py"
+    ],
+    [
+     "yt_dlp/YoutubeDL.py",
+     "test/test_networking.py",
+     "yt_dlp/networking/exceptions.py",
+     "yt_dlp/networking/_websockets.py",
+     "yt_dlp/networking/common.py"
+    ]
+   ]
+  }
+ ],
+ "chain_intact": true,
+ "srcx5_all_pass": true
+}

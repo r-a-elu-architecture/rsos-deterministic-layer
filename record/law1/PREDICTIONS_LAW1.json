@@ -1,0 +1,242 @@
+[
+ {
+  "repo": "521xueweihan_HelloGitHub",
+  "objects": 1602,
+  "reads": 12676,
+  "field_raw": 289411668,
+  "room_raw": 36520186,
+  "F_pred": 7.924704107476342
+ },
+ {
+  "repo": "AUTOMATIC1111_stable-diffusion-webui",
+  "objects": 8,
+  "reads": 38,
+  "field_raw": 1613194,
+  "room_raw": 267451,
+  "F_pred": 6.031736654564761
+ },
+ {
+  "repo": "Comfy-Org_ComfyUI",
+  "objects": 47,
+  "reads": 321,
+  "field_raw": 18076210,
+  "room_raw": 2715480,
+  "F_pred": 6.656727355752943
+ },
+ {
+  "repo": "D4Vinci_Scrapling",
+  "objects": 231,
+  "reads": 1167,
+  "field_raw": 38268504,
+  "room_raw": 7766423,
+  "F_pred": 4.9274297833120855
+ },
+ {
+  "repo": "EbookFoundation_free-programming-books",
+  "objects": 32,
+  "reads": 202,
+  "field_raw": 9783219,
+  "room_raw": 1619638,
+  "F_pred": 6.040373836622751
+ },
+ {
+  "repo": "Graphify-Labs_graphify",
+  "objects": 65,
+  "reads": 459,
+  "field_raw": 84941486,
+  "room_raw": 12339471,
+  "F_pred": 6.88372183864284
+ },
+ {
+  "repo": "NousResearch_hermes-agent",
+  "objects": 108,
+  "reads": 654,
+  "field_raw": 34902091,
+  "room_raw": 6374753,
+  "F_pred": 5.47504993526808
+ },
+ {
+  "repo": "Panniantong_Agent-Reach",
+  "objects": 0,
+  "reads": 0,
+  "field_raw": 0,
+  "room_raw": 0,
+  "F_pred": null
+ },
+ {
+  "repo": "Shubhamsaboo_awesome-llm-apps",
+  "objects": 0,
+  "reads": 0,
+  "field_raw": 0,
+  "room_raw": 0,
+  "F_pred": null
+ },
+ {
+  "repo": "Significant-Gravitas_AutoGPT",
+  "objects": 233,
+  "reads": 1632,
+  "field_raw": 69149422,
+  "room_raw": 9943866,
+  "F_pred": 6.953977658186464
+ },
+ {
+  "repo": "TheAlgorithms_Python",
+  "objects": 36,
+  "reads": 192,
+  "field_raw": 1600598,
+  "room_raw": 272357,
+  "F_pred": 5.876838120555007
+ },
+ {
+  "repo": "anthropics_skills",
+  "objects": 618,
+  "reads": 3326,
+  "field_raw": 68130247,
+  "room_raw": 13679100,
+  "F_pred": 4.980608885087469
+ },
+ {
+  "repo": "browser-use_browser-use",
+  "objects": 0,
+  "reads": 0,
+  "field_raw": 0,
+  "room_raw": 0,
+  "F_pred": null
+ },
+ {
+  "repo": "donnemartin_system-design-primer",
+  "objects": 44,
+  "reads": 213,
+  "field_raw": 21954560,
+  "room_raw": 4713359,
+  "F_pred": 4.657943517563589
+ },
+ {
+  "repo": "github_spec-kit",
+  "objects": 71,
+  "reads": 463,
+  "field_raw": 20062062,
+  "room_raw": 3367867,
+  "F_pred": 5.956904473959334
+ },
+ {
+  "repo": "harry0703_MoneyPrinterTurbo",
+  "objects": 138,
+  "reads": 905,
+  "field_raw": 48047429,
+  "room_raw": 8359997,
+  "F_pred": 5.747302182046238
+ },
+ {
+  "repo": "huggingface_transformers",
+  "objects": 343,
+  "reads": 2351,
+  "field_raw": 119987212,
+  "room_raw": 17957604,
+  "F_pred": 6.681693838443035
+ },
+ {
+  "repo": "krahets_hello-algo",
+  "objects": 13227,
+  "reads": 74744,
+  "field_raw": 1257403363,
+  "room_raw": 223443922,
+  "F_pred": 5.627377785644131
+ },
+ {
+  "repo": "langchain-ai_langchain",
+  "objects": 112,
+  "reads": 345,
+  "field_raw": 38907818,
+  "room_raw": 12936996,
+  "F_pred": 3.0074847360237262
+ },
+ {
+  "repo": "langflow-ai_langflow",
+  "objects": 49,
+  "reads": 286,
+  "field_raw": 39840616,
+  "room_raw": 5169693,
+  "F_pred": 7.706572904812723
+ },
+ {
+  "repo": "langgenius_dify",
+  "objects": 525,
+  "reads": 2743,
+  "field_raw": 64140919,
+  "room_raw": 9792531,
+  "F_pred": 6.5499837580294615
+ },
+ {
+  "repo": "microsoft_markitdown",
+  "objects": 176,
+  "reads": 1225,
+  "field_raw": 31214284,
+  "room_raw": 4491218,
+  "F_pred": 6.950071005237332
+ },
+ {
+  "repo": "nextlevelbuilder_ui-ux-pro-max-skill",
+  "objects": 125,
+  "reads": 1217,
+  "field_raw": 29620742,
+  "room_raw": 3728363,
+  "F_pred": 7.9447044185343545
+ },
+ {
+  "repo": "openai_whisper",
+  "objects": 34,
+  "reads": 264,
+  "field_raw": 43756135,
+  "room_raw": 6235436,
+  "F_pred": 7.017333671614944
+ },
+ {
+  "repo": "practical-tutorials_project-based-learning",
+  "objects": 38,
+  "reads": 86,
+  "field_raw": 6099015,
+  "room_raw": 2901981,
+  "F_pred": 2.101672960643092
+ },
+ {
+  "repo": "public-apis_public-apis",
+  "objects": 0,
+  "reads": 0,
+  "field_raw": 0,
+  "room_raw": 0,
+  "F_pred": null
+ },
+ {
+  "repo": "sherlock-project_sherlock",
+  "objects": 5,
+  "reads": 30,
+  "field_raw": 354276,
+  "room_raw": 59546,
+  "F_pred": 5.949618782118026
+ },
+ {
+  "repo": "vinta_awesome-python",
+  "objects": 25,
+  "reads": 134,
+  "field_raw": 4902821,
+  "room_raw": 709235,
+  "F_pred": 6.91283002107905
+ },
+ {
+  "repo": "yt-dlp_yt-dlp",
+  "objects": 63,
+  "reads": 245,
+  "field_raw": 18041953,
+  "room_raw": 4773857,
+  "F_pred": 3.779324139788854
+ },
+ {
+  "repo": "ytdl-org_youtube-dl",
+  "objects": 33,
+  "reads": 180,
+  "field_raw": 21490278,
+  "room_raw": 4179589,
+  "F_pred": 5.141720394038744
+ }
+]
