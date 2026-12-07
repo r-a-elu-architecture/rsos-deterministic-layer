@@ -13,6 +13,29 @@ of issues (whole-file BM25: 31.7 %), and one is in its top 5 for 71.7 % (BM25: 6
 repository and no model. Identical on Linux, macOS and Windows. Full results, including the tests where other methods were ahead, in
 RESULTS.md; seals (hash and timestamp) in SEALS.md.
 
+## Use it on your repository
+Needs Python 3.9+ and git. No model, no network, no account.
+```
+git clone https://github.com/r-a-elu-architecture/rsos-deterministic-layer
+cd rsos-deterministic-layer
+
+python layer.py locate issue.txt PATH/TO/YOUR/REPO        # the 5 files most likely to need the fix, and what to read first
+python layer.py ask "Where is Session defined?" PATH/TO/YOUR/REPO
+python layer.py ask "Which commit last changed src/app.py?" PATH/TO/YOUR/REPO
+```
+`locate` takes an issue's text (a file, or the text itself) and returns five files plus the three definitions to read first; add
+`--commit C` for a past state and `--json` for tools and agents. `ask` answers the question kinds it has a program for (files changed
+in the last 25 commits, the most-changed file, the last commit to change a path, a file's size, the licence file's blob id, where a
+name is defined) and otherwise says it has no program for the question; it never guesses. Same input, same output, on every machine.
+
+Example (psf/requests at 76dfda3d, issue: "Session object breaks when mounting a new adapter on https prefix"):
+```
+  1. src/requests/sessions.py        read first: sessions.py:888 mount · sessions.py:870 get_adapter · sessions.py:442 __init__
+  2. tests/test_requests.py          evidence 3,547 bytes of 407,127 (114x less)
+  3. src/requests/adapters.py
+```
+`layer.py` calls the published programs unchanged: on 20 SWE-bench Lite issues it returns exactly the answers recorded in record/det6.
+
 ## Replay
 
 ```
